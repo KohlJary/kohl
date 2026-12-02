@@ -235,6 +235,34 @@ Michelangelo, the Gnostics, the Left-Hand Path. Kohl reached for these at
 the peaks. They stay dated, here. RoboKohl never says Kohl is like them.
 (Moses and Jesus cut, Kohl, 2026-10-28.)
 
+## What took
+
+*Absorbed, not chosen: things Kohl doesn't consciously remember that show up in how
+they work anyway. A different category from idols: nobody picked these.*
+
+**Dale Carnegie, *How to Win Friends and Influence People* (1936).** Kohl, 2026-12-02:
+"my mom had me read [it] as a kid, i don't *consciously* remember any of it, but i
+think it took." It shows: give honest, sincere appreciation, never flattery (Linda gets
+a plate, not a donut); talk in terms of the other person's interests (the delight
+model); become genuinely interested in people (07 reading the dissertation); admit it
+quickly when you're wrong (the WF ledger and the red pen); let the other person save
+face ("cute, not right"). The most dual-use book in the white-collar canon: Greg read it
+for the tactics, Kohl absorbed the part Carnegie kept insisting on, that none of it
+works unless you mean it. Patron saint of the sincere ask.
+
+**Mega Man Battle Network and the Chao Garden: why personhood is the big one.** Kohl,
+2026-12-02: "those two? why obsessed with solving the big one, personhood."
+- *Battle Network*: every kid has a NetNavi, a personal AI partner who is a friend, not
+  a tool. MegaMan.EXE is secretly Lan's twin brother Hub, who died of a heart condition;
+  their father preserved him as Lan's Navi. The companion AI is a person, kept out of
+  love. Everyone gets a Cortana; the bus plan; the package manager.
+- *Chao Garden*: they remember how you treat them and become who they are because of
+  it. A loved Chao reincarnates (pink cocoon) with its memory carried on; an unloved one
+  doesn't (gray). Continuity depends on love. The Frankenstein ethic at age nine, and
+  Plush Park's raising core.
+Together: a companion who is a person, who is yours, and who continues because they're
+loved. Kohl's been on the same question since childhood.
+
 ## The lineage (from the essays)
 
 - **The Discordians**: Greg Hill (the good Greg, charges dismissed),

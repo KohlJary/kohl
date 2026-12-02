@@ -33,6 +33,11 @@ It's a real program, not a joke package. A deeply bizarre one, on purpose.
 Pitched, originally, as "a bootleg Tamagotchi sold out of a van behind a
 rave." That's still accurate.
 
+You do not have to put yourself in the package manager to try this.
+We are either making a point in the space as provocatively as possible, or
+we are simply completely insane. You can make a little computer guy without
+signing up for all that.
+
 ## What it does
 
 `kohl` is a persona for [gremlincore](https://github.com/KohlJary/gremlincore),

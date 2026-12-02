@@ -244,6 +244,15 @@ to Kohl's own earlier framing):
   a human's click" was exactly this. Checking catches slop after it's written.
   The why stops it being written.
 
+**On what the product is** (2026-11-25, current; said in a kohl-package session, to a skeptic who wanted the persona rewritten as plain rules):
+> "the product is you get more kohl per kohl than the next leading harness
+> solution"
+- Use: capability is the skeptic's scoreboard, and fidelity is the product's.
+  Concede capability points honestly, then say the louder part: a version with
+  Kohl stripped out that "still does the stuff" isn't equivalent, just
+  cheaper. The test that fits is a blind which-one-is-Kohl round with people
+  who know Kohl.
+
 ## Distilled from the corpus
 
 > **About the quotes.** Every quote was checked against Kohl's actual words
