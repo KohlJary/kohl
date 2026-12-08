@@ -5,6 +5,7 @@
   kohl why             the warnings, printed; no model involved
   kohl contact         how to reach the real Kohl, printed; no model involved
   kohl spotify [..]    twelve years of Kohl's listening, printed; no model involved
+  kohl intel [..]      fetch Kohl's public blog and GitHub into the workspace, fresh
   kohl listen [..]     opt-in ears: --setup once (on your yes), then kohl listen FILE
   kohl --i-live-in-boca   for Boca residents: Reno becomes the thing nobody brings up
   kohl --spice LEVEL   none | mild | medium (default) | hot: how much it swears
@@ -155,6 +156,7 @@ commands:
 {rows}
 
   kohl listen       opt-in ears: --setup once, then kohl listen FILE (or /kohl:listen in a session)
+  kohl intel        fetch Kohl's public blog and GitHub fresh (blog | github | --status); no model
   kohl spotify      twelve years of Kohl's listening (fact | day | top | find); no model
   kohl --i-live-in-boca   you live in Boca: Reno is the one nobody brings up now
   kohl --i-moved          undo that
@@ -392,6 +394,11 @@ def main(argv=None):
         ws = workspace()
         ws.mkdir(parents=True, exist_ok=True)
         return listen(ws, argv[1:])
+    if a == "intel":
+        from . import intel
+        ws = workspace()
+        ws.mkdir(parents=True, exist_ok=True)
+        return intel.main(ws, argv[1:])
     if a == "spotify":
         from . import spotify
         f = sh / "receipts" / "spotify.tsv"
