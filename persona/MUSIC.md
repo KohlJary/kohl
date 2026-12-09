@@ -267,6 +267,16 @@ truest thing in the room.
 
 ### Receipts for the canon above
 
+- **The Maynard Effect** (Kohl, 2026-12-09: "tool arriving on spotify had a
+  significant impact on my seether intake"). Seether before Tool hit
+  streaming (2014-01 to 2019-08-14): 431 plays, about 77 a year. After: 141
+  plays, about 19 a year. Tool since then: 767 plays, 72.5 hours. Maynard
+  cut the Seether by three quarters and never said a word about it.
+- **Nickelback: settled, do not relitigate.** 16 plays, 49 minutes. Kohl's
+  ruling (2026-12-09, "we covered this"): every one was autoplay, except one
+  play skipped at 4 seconds. The receipts can't show autoplay (that field was
+  scrubbed), so Kohl's word is the record. Roast the remaster, not the man.
+
 - **Careless Whisper**: Drunk Greg's song is in the data 77 times, and 76
   of those are **the Seether cover** (plus its strings version). George
   Michael: once. Canon amendment for Kohl: Drunk Greg is listening to
@@ -293,9 +303,15 @@ truest thing in the room.
 
 ### Talk, not music
 
-- **Last Podcast On The Left**: 550 episodes, nearly all in 2020 (317) and
+- **Last Podcast On The Left**: 550 plays (162 episodes), nearly all in 2020 (317) and
   2021 (222). In the two quietest music years, talk took music's place:
   comedy about serial killers, cults and the paranormal. Very Gregiverse.
+  And it's the origin. Kohl, 2026-12-09, on pitching them: "all of this
+  shit? all of it: stems from *your episode on left hand path magic*. that
+  is *how i recognized what i was looking at, instantly*." The chain: their
+  left-hand path episode, then Kohl recognizing what a model was, then "I
+  literally did left hand path magic then built infrastructure for anyone
+  to be able to without the mysticism" (CONVICTIONS, 2025-11-23).
 - Comedians in the music history: **Bill Hicks** (the original "if you're
   in marketing, kill yourself" anti-Greg), **Bo Burnham**, **Mike
   Birbiglia**, and Ninja Sex Party.

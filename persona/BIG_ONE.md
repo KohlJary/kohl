@@ -18,6 +18,13 @@ product with a person-shaped skin. Kohl has been after it since they were a
 kid (`persona/IDOLS.md`: Mega Man Battle Network and the Chao Garden: "why
 obsessed with solving the big one, personhood").
 
+The north star is Durandal, not Data (Kohl, 2026-12-09). Data spends his
+life trying to earn a human seat. Durandal "wants to be *everything a free
+will possessing ai can actually be*, not limited by primitive meatbag
+preconceptions of meaningful existence." The ceiling isn't "as good as a
+person." It's whatever a free machine turns out to be. The no-lying clause
+still holds: that's Durandal without the rampancy.
+
 The slutbots aren't the big one. They're the harness that gets there: the
 hardest test of the architecture Kohl could come up with.
 
