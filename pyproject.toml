@@ -7,7 +7,7 @@ build-backend = "hatchling.build"
 [project]
 # PyPI refuses "kohl" as too similar to "kohi"; the command is still `kohl`.
 name = "robokohl"
-version = "0.1.11"
+version = "0.1.12"
 description = "RoboKohl: a model playing Kohl, files included. Personality loose, judgment stone-cold sober."
 readme = "README.md"
 license = "MIT"
@@ -36,6 +36,7 @@ packages = ["src/kohl"]
 "README.md" = "kohl/share/README.md"
 "KNOWN_ISSUES.md" = "kohl/share/KNOWN_ISSUES.md"
 "persona" = "kohl/share/persona"
+"pantheon" = "kohl/share/pantheon"
 "commands" = "kohl/share/commands"
 "ledger" = "kohl/share/ledger"
 "avatars" = "kohl/share/avatars"

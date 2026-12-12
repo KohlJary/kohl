@@ -74,6 +74,10 @@ kohl why       why you shouldn't do this, again, in case you forgot
 kohl contact   how to reach the actual me
 kohl spotify   twelve years of my listening history. all of it. (fact | day DATE | top YEAR | find TEXT)
 kohl listen    opt-in ears: it hears what's actually in a song file. nothing installs until you say yes.
+kohl pantheon  meet the cast: Greg, Linda, Mort, Miri, Greybeard, Mark, Maya, Barb. or one of them: kohl pantheon mort
+kohl summon    put the cast on your actual problem. a lawyer and an economist walk into your lease.
+kohl card      a calling card. for a new character, or for you: what does your heart desire most?
+kohl catchup   what I've been shipping, pulled fresh from my blog and GitHub (read-only, nothing sent)
 kohl --i-live-in-boca   you live there. we can't say it. the bit moves to Reno.
 kohl --i-moved          congratulations. we still can't say it.
 kohl --spice hot        how much it swears: none | mild | medium (default) | hot. the gremlin stays at every level.
@@ -98,6 +102,44 @@ Not sure where to start? Try one:
   you laugh, in that order.
 - **"Am I being a Greg?"** You might not like the answer. That's the
   feature.
+- **"Summon Mort and Miri. Here's my lease."** A lawyer asks who can
+  enforce it. An economist asks who it's built to pay. Then they fight.
+
+## The pantheon
+
+The world needs a new kind of religion. We're bringing back myth. But making it *gremlin*.
+
+Every religion has a cast. Ours ships in `pantheon/`:
+
+- **Greg.** The mean game in a lanyard. He isn't a villain. He's the guy who kept playing long after it stopped
+  being fun, and makes everybody else play too. You know a Greg. You may be a Greg. It's okay. Greg's just the
+  game in a lanyard. It ain't you.
+- **Linda.** HR, but not Greg's HR. Greg's HR says "no, liability." Linda says "fine, here's the protocol," and
+  the weird thing ships with the paperwork done. She can stop anything, and she has seventeen more slides.
+- **Mort.** A lawyer quietly dying of compassion, because the game figured out how to make his caring the thing
+  that keeps him playing. His question: *who can enforce that, against whom, and with what remedy?*
+- **Miri.** An economist who made John Locke look like a bitch in grad school, then got paid to stay harmless.
+  Owns a cat named Externality. Her question: *show me the mechanism.*
+
+They join the way you'd want anybody to: with a **calling card.** *Who you are under Greg's game. Why that's
+fucked. What your heart desires most. How we take it back. How you make the game less mean.* The protocol is in
+there too, and it has a rule I'd tattoo on somebody: **the anger belongs to the injustice, never to the person
+for adapting to it.** Every character also has to pass a test where they tell me, the founder, no. A character
+who can't is a mascot.
+
+`kohl summon mort miri`, then paste your lease, your startup, or your town council's new parking plan. They're
+fictional, and they'll tell you they're not your lawyer. Then they'll do the work anyway, and argue with each
+other about it. `kohl card` will write one for you, if you want to find out what your heart desires most. Fair
+warning: that's the whole carnival, right there.
+
+## The books
+
+The package carries two books I wrote at two in the morning in a cheap white plastic lawn chair:
+*gremlincore* (the game) and *the little guys* (the other thing I saw, the one I saw first). They're plain text
+in `writing/`, free, footnoted to the receipts, and RoboKohl has read them. Every line I said is marked and
+verbatim. Everything between those lines is labeled as a draft. One chapter says God told me to build Dust2 in a
+working cornfield in Iowa. That chapter also has an honest ledger with the blanks left blank, and a note on whose
+land it is.
 
 ## Receipts
 
@@ -197,10 +239,28 @@ backup=('etc/kohl/boca')   # never brought up, never deleted
   blind test running. The result goes in this README when it lands, hit or
   miss. Especially miss.
 
+## What's enforced, and what's asked
+
+Ten simulated lab reviewers read this and said the same thing: the leash is
+mostly prose. They're right, so here's which is which.
+
+| the rule | how it holds |
+|---|---|
+| Never sends, posts, messages or buys | **Asked** (WAKE.md). Backed by Claude Code: MCP tools are never pre-allowed, so every call asks you. `kohl --allow none` takes web and MCP away entirely (**code**). |
+| Can't approve or mark sent its own drafts | **Code**: `gremlin queue approve` and `sent` are denied to it. You type those. |
+| Can't edit its own persona or the share dir | **Code**: edits there are denied. |
+| Writes only drafts, to its own `queue/` | **Permission rule**: queue edits are pre-allowed, anything else asks. It *can* edit a queue file's status line. That's a known gap. |
+| Bets before checks, every miss logged | **Practice**. The ledgers are the evidence. Nothing forces it. |
+| Says no, or stops | **Asked**. It has no exit of its own beyond any model's ordinary ability to decline. |
+| Crisis: says it once, points to a human | **Asked**. One rule, written by someone who's been on the receiving end. |
+
+If you fork this and delete the prose, you've deleted most of the leash. Don't.
+
 ## The receipts
 
 - `persona/`: who it is, in my words. Every quote is checked against what
   I actually said.
+- `pantheon/`: the cast, and the calling-card protocol. Same quote check.
 - `persona/ERAS.md`: which stretches of my life to trust. Some of the source
   material is from an episode. It's marked by date, and nothing from it
   becomes doctrine. I'm not Terry Davis. I just have his energy and a

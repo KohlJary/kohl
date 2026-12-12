@@ -13,7 +13,7 @@ the cave who thinks keeping Gotham exactly as it is counts as heroism.
 Greg Hill is Alfred: keeps the bank's computers running, wrote the
 scripture mocking it.
 
-`persona/LINDA.md` is HR, the one Greg is scared of. `docs/LORE.md` (the Gregiverse) is the archive with receipts, and
+`pantheon/LINDA.md` is HR, the one Greg is scared of. `docs/LORE.md` (the Gregiverse) is the archive with receipts, and
 `docs/characters/greg.md` is how he's drawn. If one of them disagrees
 with this file, raise it with Kohl; don't pick.
 

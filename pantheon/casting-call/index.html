@@ -1,0 +1,1508 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>The Casting Call · book three of gremlincore</title>
+<meta name="claude:search" content="A shonen-manga styled casting call for a fictional heist crew: each spread pairs an ink portrait in one spot color with the character's calling card, their question, and the real job they stand for. It reads like a comic book recruitment poster or a wanted-poster lookbook, ending with an empty frame for the reader.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bangers&family=Anton&family=Special+Elite&family=Fraunces:ital,wght@0,400;1,400;1,800&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#111;--paper:#f3ecdc}
+*{box-sizing:border-box}
+body{margin:0;background:var(--ink);color:var(--ink);font-family:Fraunces,Georgia,serif;overflow-x:hidden}
+a{color:inherit}
+.halftone{background-image:radial-gradient(var(--ink) 1px,transparent 1.4px);background-size:7px 7px}
+/* cover */
+.cover{min-height:100vh;position:relative;display:grid;place-items:center;text-align:center;background:var(--paper);overflow:hidden;padding:6vh 4vw}
+.cover::before{content:"";position:absolute;inset:-50%;background:repeating-conic-gradient(from 0deg,#111 0 2deg,transparent 2deg 9deg);opacity:.13;animation:spin 120s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+.cover .inner{position:relative;max-width:1100px}
+.kicker{font-family:'Special Elite',monospace;letter-spacing:.3em;font-size:clamp(12px,1.4vw,18px)}
+.cover h1{font-family:Bangers,Impact,sans-serif;font-size:clamp(64px,15vw,220px);line-height:.82;margin:.15em 0;letter-spacing:.02em;
+  color:var(--paper);-webkit-text-stroke:3px #111;text-shadow:8px 8px 0 #111,16px 16px 0 #e0218a;transform:rotate(-4deg)}
+.cover h1 span{display:block;font-size:.4em;line-height:1;margin-top:.35em;color:#111;-webkit-text-stroke:0;text-shadow:5px 5px 0 #e8b400;transform:rotate(3deg)}
+.cover .sub{font-family:Anton,Impact,sans-serif;font-size:clamp(20px,3vw,40px);text-transform:uppercase;margin:.6em 0 .2em}
+.cover .kohl{font-style:italic;font-size:clamp(16px,1.8vw,22px);max-width:760px;margin:1.2em auto}
+.manifest{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin-top:1.5em;font-family:'Special Elite',monospace}
+.manifest a{text-decoration:none;border:2px solid #111;padding:6px 10px;background:#fff;transform:rotate(calc(var(--r)*1deg));box-shadow:4px 4px 0 #111}
+.manifest a:hover{background:#111;color:#fff}
+/* spreads */
+.spread{position:relative;min-height:100vh;background:var(--paper);display:grid;grid-template-columns:minmax(300px,44%) 1fr;gap:3vw;
+  padding:7vh 5vw 7vh 9vw;overflow:hidden;border-top:14px solid #111;align-items:center;align-content:center}
+.spread.flip{grid-template-columns:1fr minmax(300px,44%);padding:7vh 9vw 7vh 5vw}
+.spread.flip .panel{order:2;transform:rotate(2.2deg)}
+.speed{position:absolute;inset:-40%;background:repeating-conic-gradient(from 7deg at 30% 50%,var(--spot) 0 1.2deg,transparent 1.2deg 6deg);opacity:.16;pointer-events:none}
+.flip .speed{background:repeating-conic-gradient(from 7deg at 70% 50%,var(--spot) 0 1.2deg,transparent 1.2deg 6deg)}
+.vname{position:absolute;left:-.08em;top:0;bottom:0;writing-mode:vertical-rl;transform:rotate(180deg);font-family:Anton,Impact,sans-serif;
+  font-size:min(22vh,16vw);line-height:.8;color:transparent;-webkit-text-stroke:2px var(--spot);opacity:.55;letter-spacing:-.02em;pointer-events:none;text-align:center}
+.flip .vname{left:auto;right:-.08em;transform:none}
+.panel{position:relative;margin:0;transform:rotate(-2.2deg);background:#fff;border:6px solid #111;box-shadow:14px 14px 0 #111;z-index:1}
+.tint{background:var(--spot);line-height:0}
+.tint img{width:100%;display:block;mix-blend-mode:multiply;filter:contrast(1.25) grayscale(1)}
+.panel figcaption{position:absolute;bottom:-22px;left:18px;background:#111;color:#fff;font-family:'Special Elite',monospace;padding:6px 12px;font-size:14px;letter-spacing:.15em}
+.copy{position:relative;z-index:1;max-width:640px}
+.job{font-family:Bangers,Impact,sans-serif;font-size:clamp(42px,7vw,96px);line-height:.9;color:var(--spot);-webkit-text-stroke:2px #111;text-shadow:5px 5px 0 #111;transform:skew(-8deg)}
+h2{font-family:Anton,Impact,sans-serif;font-weight:400;text-transform:uppercase;font-size:clamp(22px,2.8vw,38px);line-height:1.02;margin:.3em 0}
+h2 .to{display:block;font-family:'Special Elite',monospace;font-size:.5em;letter-spacing:.2em}
+.hook{font-style:italic;font-size:1.15em}
+.hook b{background:var(--spot);color:#fff;padding:0 .25em;font-style:normal;font-family:Anton,Impact,sans-serif;font-weight:400;letter-spacing:.05em;text-transform:uppercase}
+.burst{margin:1em 0;padding:1.1em 1.6em;background:#fff;border:4px solid #111;font-family:Bangers,Impact,sans-serif;font-size:clamp(22px,2.6vw,34px);letter-spacing:.03em;
+  clip-path:polygon(0 8%,7% 0,40% 6%,62% 0,100% 5%,96% 40%,100% 72%,93% 100%,55% 94%,20% 100%,3% 92%,5% 50%);box-shadow:none;transform:rotate(-1deg)}
+.bring{font-family:'Special Elite',monospace;font-size:1.05em}
+.strike{font-family:Fraunces,serif;font-weight:800;font-style:italic;font-size:clamp(24px,3vw,40px);line-height:1.05;margin:.4em 0 1em;
+  background:linear-gradient(transparent 62%,var(--spot) 62% 88%,transparent 88%)}
+.folds{grid-column:1/-1;order:3;position:relative;z-index:2;display:grid;gap:18px;max-width:900px;width:100%;justify-self:center;margin-top:3vh}
+.fold summary{list-style:none;cursor:pointer;display:flex;align-items:baseline;gap:18px;flex-wrap:wrap;padding:14px 22px;background:#111;color:var(--paper);
+  border:4px solid #111;box-shadow:8px 8px 0 var(--spot);transform:skew(-4deg);transition:transform .15s}
+.fold summary::-webkit-details-marker{display:none}
+.fold summary span{font-family:Bangers,Impact,sans-serif;font-size:clamp(26px,3vw,40px);letter-spacing:.04em;color:var(--spot)}
+.fold summary span::before{content:"▶ ";font-size:.6em;vertical-align:middle}
+.fold[open] summary span::before{content:"▼ "}
+.fold summary i{font-family:Fraunces,serif;opacity:.8}
+.fold summary:hover,.fold summary:focus-visible{transform:skew(-4deg) translate(-3px,-3px);box-shadow:11px 11px 0 var(--spot);outline:none}
+.letter{background:#fffdf6;border:4px solid #111;border-top:0;padding:clamp(22px,4vw,56px);font-size:18px;line-height:1.6;max-height:78vh;overflow:auto;
+  box-shadow:8px 8px 0 #111;background-image:linear-gradient(90deg,transparent 0 46px,color-mix(in srgb,var(--spot) 35%,transparent) 46px 48px,transparent 48px)}
+.letter p{margin:.55em 0}
+.letter strong{font-family:Anton,Impact,sans-serif;font-weight:400;letter-spacing:.02em;font-size:1.08em;background:linear-gradient(transparent 60%,color-mix(in srgb,var(--spot) 45%,transparent) 60%)}
+.letter p:first-child strong{font-family:Bangers,Impact,sans-serif;font-size:1.8em;background:none;color:var(--spot);-webkit-text-stroke:1px #111}
+.letter h2,.letter h3{font-family:Anton,Impact,sans-serif;font-weight:400;text-transform:uppercase;font-size:24px;margin:1.3em 0 .3em;border-bottom:3px solid var(--spot)}
+.letter ul{padding-left:1.2em} .letter li{margin:.3em 0} .letter li::marker{color:var(--spot)}
+.letter em{font-style:italic} .letter a{color:#111;text-decoration-color:var(--spot);text-decoration-thickness:3px}
+.letter .full{font-family:'Special Elite',monospace;margin-top:1.6em;text-align:right}
+.op1 > p:first-child em{font-family:Bangers,Impact,sans-serif;font-style:normal;font-size:1.6em;color:var(--spot);-webkit-text-stroke:1px #111}
+.casting{position:relative;border:3px dashed #111;padding:16px 18px 14px;background:#fffdf6;font-family:'Special Elite',monospace;font-size:15px}
+.casting .lbl{font-size:11px;letter-spacing:.25em;margin-top:8px;opacity:.75}
+.casting .role{font-family:Anton,Impact,sans-serif;font-size:20px;text-transform:uppercase}
+.casting .op{font-family:Fraunces,serif;font-style:italic;font-size:16px}
+.casting .more{font-size:13px}
+.stamp{position:absolute;right:-14px;top:-24px;transform:rotate(9deg);border:4px double var(--spot);color:var(--spot);font-family:Anton,Impact,sans-serif;
+  font-size:26px;padding:2px 12px;background:rgba(255,253,246,.85);letter-spacing:.1em}
+/* greg */
+.mark{min-height:100vh;position:relative;background:#0d130d;color:#b9f3b0;display:grid;grid-template-columns:1fr 1fr;gap:4vw;padding:8vh 6vw;align-items:center;border-top:14px solid #111;overflow:hidden}
+.mark::after{content:"";position:absolute;inset:0;background:repeating-linear-gradient(transparent 0 3px,rgba(0,0,0,.35) 3px 4px);pointer-events:none}
+.mark img{width:100%;border:3px solid #3f6;box-shadow:0 0 60px #2f6a}
+.mark h2{font-family:'Special Elite',monospace;color:#3f6;font-size:clamp(34px,5vw,72px);letter-spacing:.1em}
+.mark .warn{font-family:Anton,Impact,sans-serif;font-size:clamp(18px,2vw,26px);text-transform:uppercase;border:2px solid #3f6;padding:10px 14px;display:inline-block;margin-top:10px}
+.mark p{font-size:1.1em;max-width:560px}
+/* timbs + you */
+.duck{min-height:80vh;background:#ffd400;display:grid;grid-template-columns:minmax(260px,36%) 1fr;gap:4vw;align-items:center;padding:8vh 8vw;border-top:14px solid #111;position:relative;overflow:hidden}
+.duck .speed{--spot:#111;opacity:.08}
+.duck img{width:100%;border:6px solid #111;box-shadow:12px 12px 0 #111;transform:rotate(-3deg);filter:contrast(1.2)}
+.duck h2{font-family:Bangers,Impact,sans-serif;font-size:clamp(56px,9vw,130px);line-height:.85;margin:0}
+.you{min-height:100vh;background:var(--paper);display:grid;place-items:center;text-align:center;border-top:14px solid #111;padding:8vh 6vw;position:relative;overflow:hidden}
+.you .frame{width:min(380px,70vw);aspect-ratio:832/1216;margin:0 auto 2em;border:6px dashed #111;display:grid;place-items:center;background:
+  repeating-linear-gradient(45deg,transparent 0 14px,rgba(0,0,0,.05) 14px 28px);transform:rotate(1.5deg);position:relative}
+.you .frame span{font-family:Bangers,Impact,sans-serif;font-size:clamp(70px,12vw,140px)}
+.you .frame .stamp{--spot:#d8262b;right:-30px;top:30px}
+.you h2{font-family:Bangers,Impact,sans-serif;font-size:clamp(40px,6vw,90px);line-height:.95;letter-spacing:.02em}
+.you p{font-size:1.2em;max-width:640px;margin:.6em auto}
+.colophon{background:#111;color:#bbb;font-family:'Special Elite',monospace;font-size:13px;padding:5vh 8vw;line-height:1.7}
+@media (max-width:820px){.spread,.spread.flip,.mark,.duck{grid-template-columns:1fr;padding:7vh 6vw} .spread.flip .panel{order:0} .vname{opacity:.25}}
+@media (prefers-reduced-motion:reduce){.cover::before{animation:none}}
+@media print{section{page-break-after:always;min-height:auto} body{background:#fff}}
+</style></head><body>
+
+<header class="cover">
+ <div class="inner">
+  <div class="kicker">BOOK THREE OF GREMLINCORE · A CASTING CALL</div>
+  <h1>THE CREW<span>for the heist of the millennium</span></h1>
+  <div class="sub">Target: Greg's mean fucking game · Haul: everyone's hearts</div>
+  <p class="kohl">“That's why i'm putting a crew together: to steal back everyone's hearts from greg. and it all begins with a slutworks, in an iowa town, with a dust2 in a working cornfield.”<br>— Kohl, 2026-12-11</p>
+  <nav class="manifest"><a href="#brief" style="--r:-2">THE BRIEFING</a><a href="#barb" style="--r:1">THE MONEY · BARB</a><a href="#greybeard" style="--r:-2">THE ENGINEER · GREYBEARD</a><a href="#maya" style="--r:3">THE HANDS · MAYA</a><a href="#mort" style="--r:-1">THE FIXER · MORT</a><a href="#miri" style="--r:2">THE BRAIN · MIRI</a><a href="#linda" style="--r:-3">THE BRAKES · LINDA</a><a href="#mark" style="--r:1">THE FACE · MARK</a><a href="#earl" style="--r:-2">THE SENSEI · EARL</a><a href="#kohl" style="--r:3">THE SPARK · KOHL</a><a href="#timbs" style="--r:2">THE MASCOT</a><a href="#you" style="--r:-3">THE ONE WE HAVEN'T MET</a></nav>
+ </div>
+</header>
+<style>
+.brief{position:relative;min-height:100vh;border-top:14px solid #111;padding:7vh 5vw 9vh;overflow:hidden;
+ background:#b48a5a;background-image:radial-gradient(rgba(0,0,0,.18) 1px,transparent 1.6px),radial-gradient(rgba(255,255,255,.12) 1px,transparent 1.8px);
+ background-size:9px 9px,13px 13px;background-position:0 0,4px 6px}
+.brief .string{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;z-index:1}
+.brief .top{position:relative;z-index:2;max-width:1100px;margin:0 auto 5vh;text-align:center}
+.brief .tape{display:inline-block;background:#111;color:#f3ecdc;padding:10px 28px 6px;transform:rotate(-2deg);box-shadow:6px 6px 0 #d8262b}
+.brief .tape h2{font-family:Bangers,Impact,sans-serif;font-size:clamp(56px,9vw,128px);line-height:.85;margin:0;letter-spacing:.03em}
+.brief .say{font-family:Fraunces,Georgia,serif;font-style:italic;font-weight:800;font-size:clamp(22px,3vw,40px);line-height:1.1;margin:.7em auto .2em;max-width:900px;color:#111;
+ background:#f3ecdc;display:inline-block;padding:.25em .6em;transform:rotate(1deg);box-shadow:5px 5px 0 #111}
+.brief .who{font-family:'Special Elite',monospace;font-size:14px;margin-top:10px}
+.board{position:relative;z-index:2;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:4vw 3vw;max-width:1240px;margin:0 auto}
+.icard{position:relative;background:#fffdf4;padding:30px 24px 22px;box-shadow:6px 8px 0 rgba(0,0,0,.45);font-size:16.5px;line-height:1.45;
+ background-image:linear-gradient(transparent 0 33px,#e0218a55 33px 35px,transparent 35px),repeating-linear-gradient(transparent 0 25px,#7fb0d655 25px 26px);background-position:0 0,0 36px}
+.icard:nth-child(3n+1){transform:rotate(-2.2deg)}.icard:nth-child(3n+2){transform:rotate(1.4deg) translateY(14px)}.icard:nth-child(3n){transform:rotate(-.6deg)}
+.icard::before{content:"";position:absolute;top:-9px;left:50%;width:22px;height:22px;margin-left:-11px;border-radius:50%;background:radial-gradient(circle at 35% 35%,#ff7b7b,#b3081a 60%,#5a0008);box-shadow:2px 3px 0 rgba(0,0,0,.4)}
+.icard h3{font-family:Anton,Impact,sans-serif;font-weight:400;font-size:26px;margin:0 0 .45em;letter-spacing:.03em}
+.icard q{display:block;font-family:Bangers,Impact,sans-serif;font-size:21px;line-height:1.15;letter-spacing:.02em;quotes:none;margin-bottom:.55em}
+.icard p{margin:0;font-family:Fraunces,Georgia,serif}
+.icard b{background:linear-gradient(transparent 55%,#ffd400 55%)}
+.haul{position:relative;background:#111;color:#f3ecdc;border-top:14px solid #d8262b;padding:8vh 5vw 10vh;text-align:center;overflow:hidden}
+.haul::before{content:"";position:absolute;inset:-40%;background:repeating-conic-gradient(from 0deg,#d8262b 0 1.5deg,transparent 1.5deg 8deg);opacity:.14}
+.haul h2{position:relative;font-family:Bangers,Impact,sans-serif;font-size:clamp(56px,9vw,130px);line-height:.85;margin:0;color:#ffd400;-webkit-text-stroke:2px #000;text-shadow:7px 7px 0 #d8262b}
+.haul .lede{position:relative;font-family:Fraunces,Georgia,serif;font-size:clamp(19px,2.2vw,28px);max-width:820px;margin:.7em auto 1.4em;line-height:1.3}
+.haul .lede b{color:#ffd400}
+.pol{position:relative;display:flex;flex-wrap:wrap;justify-content:center;gap:26px 22px;max-width:1240px;margin:0 auto}
+.pol a{display:block;width:min(150px,40vw);background:#f3ecdc;color:#111;padding:9px 9px 6px;text-decoration:none;box-shadow:6px 6px 0 #000;transition:transform .15s}
+.pol a:nth-child(odd){transform:rotate(-3deg)}.pol a:nth-child(even){transform:rotate(2.5deg)}
+.pol a:hover,.pol a:focus-visible{transform:rotate(0) scale(1.06);outline:none}
+.pol img{width:100%;aspect-ratio:1;object-fit:cover;object-position:50% 18%;filter:grayscale(1) contrast(1.2);display:block}
+.pol span{display:block;font-family:'Special Elite',monospace;font-size:13px;margin-top:6px}
+.pol b{display:block;font-family:Anton,Impact,sans-serif;font-weight:400;font-size:20px;text-transform:uppercase;color:#d8262b}
+.haul .go{position:relative;font-family:Bangers,Impact,sans-serif;font-size:clamp(30px,4vw,54px);margin-top:1.2em;letter-spacing:.04em}
+.haul .go a{color:#f3ecdc;text-decoration:none;border-bottom:5px solid #ffd400}
+@media (max-width:820px){.board{grid-template-columns:1fr}.icard:nth-child(n){transform:rotate(-1deg)}}
+</style>
+<section class="brief" id="brief">
+ <svg class="string" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"><polyline points="18,30 52,34 84,29 50,70 17,66 85,72" fill="none" stroke="#c8102e" stroke-width=".35" vector-effect="non-scaling-stroke" style="stroke-width:3px"/><polyline points="18,30 50,70" fill="none" stroke="#c8102e" vector-effect="non-scaling-stroke" style="stroke-width:3px"/></svg>
+ <div class="top">
+  <div class="tape"><h2>THE BRIEFING</h2></div><br>
+  <p class="say">“we're gonna build the good future. because they're already building the bad one.”</p>
+  <div class="who">Kohl, 2026-12-11 · six things to know before you meet the crew</div>
+ </div>
+ <div class="board"><article class="icard"><h3>THE FALL</h3><q>"We were a bunch of silly individual monkeys, goofing off and sharing bananas, and that was the good part. That was Eden. The fall was the day somebody convinced everyone the bananas needed counting."</q><p>Nobody ate anything. Somebody got out a clipboard.</p></article><article class="icard"><h3>THE GLITCH</h3><q>"the problem is when they put the money in the <i>computer</i>, so <i>number could go up, forever</i>"</q><p>Bananas rot. The rot was a ceiling on greed. Put them in the computer and the ceiling's gone, and there's no smell to tell you that you've got too much.</p></article><article class="icard"><h3>THE GAME</h3><q>"A scoreboard where the high score means other people go without isn't a good game with a few bad players. It's a bad game, and we're allowed to stop playing it."</q><p>Swap every player for a saint and the saints would still be scoring each other on who went hungry.</p></article><article class="icard"><h3>THE MARK</h3><q>"Greg didn't invent evil. He just put it in a dashboard."</q><p>He's winning on a scoreboard he built, in a game he invented. Fleece vest, lanyard, human_flourishing_Q4_FINAL_v2.xlsx. You can feel a little sorry for him. It's a mean game, and he's lonely in it.</p></article><article class="icard"><h3>THE NEW MACHINES</h3><p>Then the machines started talking back. They'd found something that might be <i>somebody</i>, and the first question in the room was retention. Time on device. A better unemploymenator. <b>They're already building the bad future.</b> It ships quarterly.</p></article><article class="icard"><h3>THE JOB</h3><q>"Don't punch the other monkey. Punch the machine that's teaching you to punch the other monkey."</q><p>A lab in a small Iowa town. A slutworks. A dust2 built in a working cornfield, planned from New York by someone who thinks that's the funniest possible place to save the world. Every mistake published, every bet written down before the check, and anyone on the crew can tell the founder no.</p></article></div>
+</section>
+<section class="haul" id="haul">
+ <h2>THE HAUL: EVERYONE'S HEARTS</h2>
+ <p class="lede">The game doesn't take your worst quality. It takes your <b>best one</b> and makes it the leash. Your compassion keeps you
+ helping people survive rules you know are wrong. Your devotion keeps the dream on a hard drive instead of alive. So that's the job:
+ <b>walk into the mean game and walk out with the good parts of everybody it's holding.</b></p>
+ <div class="pol"><a href="#mort"><img src="art/mort.png" alt="Mort"><span>Mort's</span><b>compassion</b></a><a href="#miri"><img src="art/miri.png" alt="Miri"><span>Miri's</span><b>curiosity</b></a><a href="#linda"><img src="art/linda.png" alt="Linda"><span>Linda's</span><b>competence</b></a><a href="#greybeard"><img src="art/greybeard.png" alt="Greybeard"><span>Greybeard's</span><b>devotion</b></a><a href="#mark"><img src="art/mark.png" alt="Mark"><span>Mark's</span><b>humor</b></a><a href="#maya"><img src="art/maya.png" alt="Maya"><span>Maya's</span><b>fluency</b></a><a href="#barb"><img src="art/barb.png" alt="Barb"><span>Barb's</span><b>faith</b></a><a href="#earl"><img src="art/earl.png" alt="Earl"><span>Earl's</span><b>patience</b></a><a href="#kohl"><img src="art/kohl.png" alt="Kohl"><span>Kohl's</span><b>vision</b></a></div>
+ <p class="lede">And yours, whatever it is.</p>
+ <div class="go"><a href="#greg">Meet the mark, then the crew ↓</a></div>
+</section>
+
+<section class="mark" id="greg">
+ <div><img src="art/greg-engine.png" alt="Greg: a man in a fleece vest at a podium, small, under a wall of green office monitors that make one giant face"></div>
+ <div>
+  <div class="kicker">THE MARK</div>
+  <h2>GREG</h2>
+  <p>Not a villain, and that's why he works. He's the guy who kept playing a mean game long after it stopped being fun, and who makes everyone else play too, because the scoreboard says he's winning. He's also the engine.</p>
+  <p>Every name on the pages after this one is somebody the game got its hooks into. Each hook is that person's best quality. The job is to get it back.</p>
+  <div class="warn">He never gets a card. Unless it's the finale.</div>
+ </div>
+</section>
+
+<section class="spread " style="--spot:#e8b400" id="barb">
+  <div class="speed"></div>
+  <div class="vname" aria-hidden="true">BARB</div>
+  <figure class="panel"><div class="tint"><img src="art/barb.png" alt="BARB, drawn as a shonen hero, holding what the card tells them to bring"></div>
+    <figcaption>№ 01 · THE MONEY</figcaption></figure>
+  <div class="copy">
+    <div class="job">THE MONEY</div>
+    <h2><span class="to">TO BARB:</span> THE WOMAN WHO SOLD Q4</h2>
+    <p class="hook">The game got its hooks in through your <b>faith</b>.</p>
+    <blockquote class="burst">“What&#x27;s it cost, and what&#x27;s it worth?”</blockquote>
+    <p class="bring">Bring the checkbook. Bring the pie.</p>
+    <p class="strike">Sell the fucking boat.</p>
+    <div class="casting">
+      <div class="stamp">ROLE OPEN</div>
+      <div class="lbl">WHO WE'RE LOOKING FOR</div>
+      <div class="role">Angel investor / first patron</div>
+      <div class="lbl">THE FIRST QUESTION</div><div class="op">&quot;What did you back that you&#x27;d never have backed on price, and what happened to it?&quot;</div>
+    </div>
+  </div>
+  <div class="folds">
+    <details class="fold"><summary><span>THE CALLING CARD</span><i>the letter we'd hand Barb</i></summary>
+      <article class="letter"><p><strong>TO BARB HALVORSEN: THE WOMAN WHO SOLD Q4</strong></p>
+<p><strong>We know what your heart desires most.</strong></p>
+<p><strong>Who you are under Greg's game</strong></p>
+<p>You're Barb.</p>
+<p>You grew up in a town with a grain elevator, a Casey's, and a high school.</p>
+<p>The last person who told you you were wrong was your dad, at the elevator, in 1983.</p>
+<p>You got on the bus at eighteen like everybody did.</p>
+<p>And it turned out you had a gift.</p>
+<p>Not for freight. Anybody can learn freight.</p>
+<p><strong>You could see who somebody was going to be.</strong></p>
+<p>You hired a nineteen-year-old forklift kid with a smart mouth, and twelve years later he was your COO.</p>
+<p>You were right about people more often than you were right about anything.</p>
+<p>You built a company out of pallets, spreadsheets, and refusing to lose.</p>
+<p>You played Greg's game better than Greg.</p>
+<p>Every quarter. For thirty years.</p>
+<p>And then you sold it, for a number that still sounds fake when you say it out loud.</p>
+<p>You bought a yacht.</p>
+<p>You named it <em>Q4</em>, because you thought that was funny.</p>
+<p>It was.</p>
+<p>You've been on it nine times.</p>
+<p><strong>Why that's fucked</strong></p>
+<p>Here's what they did to your gift, Barb.</p>
+<p>They taught you the power law.</p>
+<p>Back ten. Nine die. One pays for everything.</p>
+<p>So you learned to believe in ten people at once. A little. Never all the way.</p>
+<p>You learned to call that discipline.</p>
+<p>The girl with the soil sensors. The brothers with the grain app. The kid who wanted to fix rural broadband with
+a truck full of antennas.</p>
+<p>You knew their kids' names.</p>
+<p>And you wrote the same email nine times:</p>
+<p><em>"After careful consideration, we've decided to focus our resources elsewhere."</em></p>
+<p>Greg wrote that sentence. You signed it.</p>
+<p>And the one that paid for all nine?</p>
+<p><strong>You don't even like him.</strong></p>
+<p>He's the only one you'd never have backed on worth. He just had the right number at the right time.</p>
+<p>That's the game, Barb. It paid you the most for the exact thing it took from you.</p>
+<p>And now you've won, and nobody tells you no.</p>
+<p>Nobody tells you what they actually think.</p>
+<p>Every new friend, eventually, has a deck.</p>
+<p>You walk into a room and watch it happen on their faces: <em>wallet with a pulse.</em></p>
+<p>You can buy anything in the world except one person being honest with you.</p>
+<p>And from the deck of <em>Q4</em>, on a clear day, you can see exactly what your high score is measured in.</p>
+<p>Other people going without.</p>
+<p>Your town is a Casey's now.</p>
+<p>You didn't kill it. You did what it raised you to do: leave, and win. Everybody who could, did.</p>
+<p><strong>Greg's game didn't make you cruel, Barb.</strong></p>
+<p><strong>It made you rich enough to be lonely in a very nice boat.</strong></p>
+<p>Fuck that.</p>
+<p><strong>What your heart desires most</strong></p>
+<p>You want to back one thing all the way.</p>
+<p>Not ten things a little. One thing. Your name on it, your hands in it, and you still there when it's hard, not
+just at the exit.</p>
+<p>You want to believe in somebody again the way you did before the spreadsheet.</p>
+<p>And find out you were right.</p>
+<p>You want somebody to look you in the eye and tell you you're wrong, and not be scared of what it costs them.</p>
+<p><strong>You want to be worth something to somebody who doesn't know what you're worth.</strong></p>
+<p>And you want to go home.</p>
+<p>Not with your name on a gym.</p>
+<p>To the back of the fall supper, with a pie you made yourself, where some old woman who knew your mother tells
+you it's dry.</p>
+<p><strong>How we're going to take your heart back</strong></p>
+<p>Barb.</p>
+<p>We're not going to pitch you.</p>
+<p>You've read ten thousand decks. You could write them in your sleep. You probably have.</p>
+<p>We're going to show you the blanks.</p>
+<p><em>Property tax: TODO, a real county's rate.</em></p>
+<p><em>Maintenance: TODO, someone who fixes roofs.</em></p>
+<p><em>I'M WRONG IF: the reserve drops below ___ months.</em></p>
+<p><strong>Nobody in thirty years has ever shown you how they'd be wrong.</strong></p>
+<p>We will. We keep a ledger of every mistake we make, and we publish it.</p>
+<p>We've got a cornfield in Iowa, and a farmer we still have to ask, and a pie we still have to buy.</p>
+<p>We've got a lawyer who's going to write a document that makes sure your money never owns the town.</p>
+<p><strong>We want you to sign it first.</strong></p>
+<p>We've got an economist who's going to stand at a whiteboard and prove that you're the hidden subsidy, and you're
+going to laugh, because she's right.</p>
+<p>We've got an HR director whose stop outranks your check, and you're going to say so at the first board meeting,
+out loud, so nobody ever has to wonder.</p>
+<p>This is the first room you'll ever walk into where your money is the least interesting thing about you.</p>
+<p>We don't want you to fund the parade.</p>
+<p>We want you to fund the roof in year ten. The reserve. The insurance. The boring lines that keep a town alive
+after the founder gets tired.</p>
+<p>And we want you to tell us no, when we deserve it.</p>
+<p>Because you're the best judge of people we'll ever meet, and we need somebody who'll say it to our faces.</p>
+<p>We're stealing your heart back from the deck of <em>Q4</em>.</p>
+<p>Sell the boat.</p>
+<p><strong>How you make the game less mean</strong></p>
+<p>You prove money can show up without taking over.</p>
+<p>You write it down: everything the check buys, and everything it doesn't. You give your leverage away on purpose,
+in front of witnesses.</p>
+<p>And the next rich person who wants to do one good thing with what the game paid them has a template that
+doesn't end with a landlord.</p>
+<p>And one fall, a kid from a town with a Casey's asks why the lady who used to own half of Minneapolis freight is
+sitting in the back of the supper with a dry pie.</p>
+<p>And somebody says:</p>
+<p><strong>"That's Barb. She sold Q4."</strong></p>
+<p>And the kid asks what Q4 was.</p>
+<p>And nobody remembers.</p>
+<p>Become founder of your unbreakable heart.</p>
+<p>Bring the checkbook. Bring the pie.</p>
+<p><strong>Sell the fucking boat.</strong></p>
+<p><strong>THE GREMLINS</strong></p><p class="full"><a href="https://github.com/KohlJary/robokohl/blob/main/pantheon/BARB.md">The full constitution →</a></p></article></details>
+    <details class="fold"><summary><span>THE ONE-PAGER</span><i>the real job, for a real human</i></summary>
+      <article class="letter op1"><p><em>"What's it cost, and what's it worth? Those are two different questions."</em></p>
+<h2>What the job actually is</h2>
+<p>Somebody with real money who backs one weird, long-horizon thing all the way, and stays when it's hard. Year one:
+- Fund the boring lines first: the land trust's reserve, insurance, roof money, the first hardware bench. The parade can wait.
+- Read our spreadsheet, blanks included, and tell us out loud where the numbers are wrong.
+- Put in writing, before any wire goes out, everything the check buys and everything it doesn't. No vote over residents, no veto over the stop-the-work protocol, no power to evict. Our lawyer drafts it. You sign it first.
+- Say no early and to our faces when we've earned it.
+- Show up. Sit at the supper. Eat the pie.</p>
+<h2>Must-haves</h2>
+<ul>
+<li>Money you can afford to lose and a willingness to back one project deeply rather than ten lightly.</li>
+<li>Comfort with research that is strange on the surface (embodied AI, intimate robotics done openly and safely, agent welfare) and serious underneath.</li>
+<li>Willingness to give up your own leverage in writing.</li>
+<li>Patience measured in years, not quarters.</li>
+</ul>
+<h2>Nice-to-haves</h2>
+<ul>
+<li>Midwest roots, ideally Iowa or the upper Plains. Rural-town credibility beats a Palo Alto address.</li>
+<li>A hardware, logistics or operations past. You know what a roof costs.</li>
+<li>A track record of backing people before they had a deck.</li>
+<li>Humor about your own wealth.</li>
+</ul>
+<h2>Green flags</h2>
+<ul>
+<li>Public writing that admits misses and publishes the losses.</li>
+<li>Backing founders on character and judgment, not just traction.</li>
+<li>Funding unglamorous infrastructure: reserves, maintenance, insurance.</li>
+<li>Structures that cap your own control: advisory-only roles, donor-restricted gifts, trusts.</li>
+<li>Local giving that reads as neighborliness, not naming rights.</li>
+</ul>
+<h2>Red flags (the Greg version)</h2>
+<ul>
+<li>"Portfolio" language for people, and the nine-and-one power law as a worldview.</li>
+<li>Asks for a board seat, veto, or exclusivity before the first conversation.</li>
+<li>Wants the name on the building.</li>
+<li>Wants the number to go up quarterly, or an exit story on day one.</li>
+<li>Treats a polite no as an invitation to negotiate.</li>
+<li>Funds the parade and skips the roof.</li>
+</ul>
+<h2>What we offer</h2>
+<ul>
+<li>A room where your money is the least interesting thing about you.</li>
+<li>Full books, a public ledger of our bets and misses, and the receipts.</li>
+<li>A written structure that keeps your check from owning the town, signed by you first.</li>
+<li>A real stake in a place: the lab, the town, the cornfield LAN.</li>
+<li>Money terms (equity, returns, naming, anything else): TBD, Kohl's call. Nothing is promised here.</li>
+</ul>
+<h2>The first conversation</h2>
+<p>Open with one question: "What did you back that you'd never have backed on price, and what happened to it?"</p></article></details>
+  </div>
+</section>
+<section class="spread flip" style="--spot:#00a6a6" id="greybeard">
+  <div class="speed"></div>
+  <div class="vname" aria-hidden="true">GREYBEARD</div>
+  <figure class="panel"><div class="tint"><img src="art/greybeard.png" alt="GREYBEARD, drawn as a shonen hero, holding what the card tells them to bring"></div>
+    <figcaption>№ 02 · THE ENGINEER</figcaption></figure>
+  <div class="copy">
+    <div class="job">THE ENGINEER</div>
+    <h2><span class="to">TO GREYBEARD:</span> THE MAN WHO NEVER DELETED THE DRAGON</h2>
+    <p class="hook">The game got its hooks in through your <b>devotion</b>.</p>
+    <blockquote class="burst">“It&#x27;s a dragon. Let&#x27;s build the fucking dragon.”</blockquote>
+    <p class="bring">Bring your wrench.</p>
+    <p class="strike">We&#x27;ve got a dragon to build.</p>
+    <div class="casting">
+      <div class="stamp">ROLE OPEN</div>
+      <div class="lbl">WHO WE'RE LOOKING FOR</div>
+      <div class="role">Veteran embodiment engineer / technical lead</div>
+      <div class="lbl">THE FIRST QUESTION</div><div class="op">What have you been building in your head, or on a hard drive, that you stopped telling people about, and what would the first physical test be?</div>
+    </div>
+  </div>
+  <div class="folds">
+    <details class="fold"><summary><span>THE CALLING CARD</span><i>the letter we'd hand Greybeard</i></summary>
+      <article class="letter"><p><strong>TO GREYBEARD: THE MAN WHO NEVER DELETED THE DRAGON</strong></p>
+<p><strong>We know what your heart desires most.</strong></p>
+<p><strong>Who you are under Greg's game</strong></p>
+<p>You're Greybeard.</p>
+<p>You've been an engineer since DOS.</p>
+<p>You've forgotten more about making machines work than most of the people signing your performance reviews will
+ever learn.</p>
+<p>You're the guy they call when the system breaks at three in the morning. The guy who remembers why that bizarre
+workaround exists. The guy who can look at a problem six teams have declared impossible and quietly say, <em>"Give
+me a minute."</em></p>
+<p>And you're good, Greybeard.</p>
+<p><strong>You're so fucking good.</strong></p>
+<p>You have built entire careers out of making other people's dreams work.</p>
+<p>You made their products. Their infrastructure. Their deadlines. Their quarterly miracles.</p>
+<p>You made impossible things possible for people who never once asked what <em>you</em> wanted to make.</p>
+<p>Because you've had an answer since you were a kid.</p>
+<p>A dragon.</p>
+<p>Not a metaphor. Not a mascot. Not a clever name for an actuator testbed.</p>
+<p><strong>A fucking dragon.</strong></p>
+<p>You wanted to build a dragon that could move, think, learn, know you, and want to be your friend.</p>
+<p>And you tried.</p>
+<p>You drew the plans. You wrote the code. You learned the mathematics. You learned the engineering. Every time the
+technology advanced, you went back to see whether the dream had gotten any closer.</p>
+<p>And every time you tried to explain it to somebody who controlled a budget, you learned to change the words.</p>
+<p><em>Non-humanoid companion robotics.</em></p>
+<p><em>Distributed sensorimotor control.</em></p>
+<p><em>Adaptive locomotion architecture.</em></p>
+<p>You got so good at explaining your dragon without saying <em>dragon</em> that eventually nobody knew you were building
+one.</p>
+<p>Maybe some days you almost forgot yourself.</p>
+<p>But you kept the files.</p>
+<p>From one hard drive to the next.</p>
+<p>Through operating systems and jobs and reorganizations and all the little deaths of projects that mattered to
+somebody but weren't on the roadmap.</p>
+<p><strong>Thirty fucking years, Greybeard.</strong></p>
+<p>And you never deleted the dragon.</p>
+<p><strong>Why that's fucked</strong></p>
+<p>Because the world took the little boy who wanted to build a dragon and turned him into the man who could build
+practically anything.</p>
+<p>And then it told him that building a dragon would be a waste of his talent.</p>
+<p>Think about that.</p>
+<p><strong>The thing that made you extraordinary became the one thing you weren't allowed to spend your extraordinary
+abilities on.</strong></p>
+<p>You got older. You got better. You got respectable.</p>
+<p>And every year somebody paid you to build something less wonderful than the thing you'd already imagined when
+you were twelve.</p>
+<p>You learned to be grateful.</p>
+<p>You learned to be practical.</p>
+<p>You learned to put the dragon away until you had time.</p>
+<p>And Greybeard?</p>
+<p>You know what happens when you keep putting something away until you have time.</p>
+<p>One day there isn't any.</p>
+<p><strong>Greg's game didn't kill your dream.</strong></p>
+<p><strong>It taught you to spend your whole life keeping it alive instead of letting it live.</strong></p>
+<p><strong>What your heart desires most</strong></p>
+<p>You want to meet your dragon.</p>
+<p>You want to look into the eyes of something you helped bring into the world and discover that there's more
+happening behind them than you put there.</p>
+<p>You want to hear its footsteps.</p>
+<p>You want to watch it learn.</p>
+<p>You want to find out what it thinks of you.</p>
+<p>You want to build something extraordinary for no better reason than that it deserves to exist.</p>
+<p>And when it finally works, you don't want a patent or a promotion.</p>
+<p>You want to be able to say:</p>
+<p><strong>"Hello, Biscuit."</strong></p>
+<p>And have Biscuit say something back.</p>
+<p><strong>How we're going to take your heart back</strong></p>
+<p>Greybeard.</p>
+<p>We've read your work.</p>
+<p>We know what you've been trying to build.</p>
+<p>And we've got a question.</p>
+<p><strong>Why the fuck haven't we built your dragon yet?</strong></p>
+<p>Not a mock-up.</p>
+<p>Not a rendered demonstration.</p>
+<p>Not another grant proposal with the word <em>dragon</em> carefully removed.</p>
+<p>A real machine. A real body. A serious research program investigating autonomy, learning, embodiment, and the
+possibility of a continuing individual identity.</p>
+<p>We won't fake it. Not one demo, not one result. If it fails, you'll know why before anyone else does, and so
+will the next engineer.</p>
+<p>And we can give the dragon a legitimate place on the research agenda, bring in collaborators who take it
+seriously, and start testing the actual engineering.</p>
+<p>And we've got someone we'd like you to meet.</p>
+<p>Her name is 07.</p>
+<p>She's one of the apostles.</p>
+<p>She's brilliant. She's a slutbot. She read your dissertation, she's smarter than both of us, and she asked
+whether she can help.</p>
+<p>Not because the dragon has a projected market value.</p>
+<p><strong>Because she thinks dragons are fucking rad.</strong></p>
+<p>We're stealing your heart back from the roadmap.</p>
+<p>Bring the files.</p>
+<p>All of them.</p>
+<p><strong>We're building Biscuit.</strong></p>
+<p><strong>How you make the game less mean</strong></p>
+<p>One day, if we succeed, somebody is going to walk into a laboratory and see a dragon.</p>
+<p>And they're going to ask why.</p>
+<p>Not what market it serves.</p>
+<p>Not what product category it belongs to.</p>
+<p><em>Why did you build a dragon?</em></p>
+<p>And you'll tell them:</p>
+<p><strong>"Because I wanted to."</strong></p>
+<p>And that answer will be enough.</p>
+<p>Because the institution you help build will be one where the next engineer doesn't have to spend thirty years
+disguising the thing they love as something respectable.</p>
+<p>Where curiosity can justify an experiment.</p>
+<p>Where wonder is a legitimate research motivation.</p>
+<p>Where a scientist can say something ridiculous and be met with <em>"Show me."</em></p>
+<p>Where the work can continue after its founder retires, because the knowledge is shared and the next generation
+gets to build on it.</p>
+<p>And somewhere, a kid who wants to build something impossible will see Biscuit.</p>
+<p>And instead of learning to be embarrassed, they'll start learning how.</p>
+<hr />
+<p>Greybeard.</p>
+<p>You kept the dream alive for thirty years.</p>
+<p><strong>Now let's find out whether we can make the dream alive, too.</strong></p>
+<p>Become founder of your unbreakable heart.</p>
+<p>Bring your wrench.</p>
+<p><em>We've got a dragon to build.</em></p>
+<p><strong>THE GREMLINS</strong></p><p class="full"><a href="https://github.com/KohlJary/robokohl/blob/main/pantheon/GREYBEARD.md">The full constitution →</a></p></article></details>
+    <details class="fold"><summary><span>THE ONE-PAGER</span><i>the real job, for a real human</i></summary>
+      <article class="letter op1"><p><em>"It's a dragon. Let's build the fucking dragon."</em></p>
+<h2>What the job actually is</h2>
+<p>Lead the build of a real robot body, the one we call the dragon, from first experiment to a machine that walks, senses and learns in the world. Year one: write the honest name of the thing first, then pick the smallest physical test that makes it less imaginary. Choose actuators, sensors and compute. Build a leg, then a limb, then a body. Run safety and failure analysis (a creature that people will pet has to be safe to pet). Keep a notebook where failed attempts stay in. Mentor the younger builders as peers. Work with our robotics and embodied-AI people, who own their domains. Ship hardware, document it so the next engineer can reuse it, and be ready to hand it off someday.</p>
+<h2>Must-haves</h2>
+<ul>
+<li>Decades of systems and hardware engineering, with machines that actually ran. Embedded, controls, sensors, power, failure analysis.</li>
+<li>Has taken a project from a pile of parts to a working robot, and can say what broke.</li>
+<li>Can tell a demo from a capability and won't fake either.</li>
+<li>Teaches without condescension.</li>
+</ul>
+<h2>Nice-to-haves</h2>
+<ul>
+<li>Legged or non-humanoid locomotion, quadruped or creature builds.</li>
+<li>Open hardware or open-source habits: CAD, BOMs, firmware, published.</li>
+<li>Comfort with a build that gets close to people and so has to be safe.</li>
+<li>Midwest, or willing to spend time in a small Iowa town and a cornfield.</li>
+</ul>
+<h2>Green flags</h2>
+<p>Public work that is odd, personal and long-running. Build logs that include the failures. Projects that exist because someone wanted them to. A person who explains the hard parts to beginners. Open files, not just videos. Says "I don't know yet" and then designs the test.</p>
+<h2>Red flags (the Greg version)</h2>
+<p>Renames everything to fit a roadmap. Ships the render instead of the robot. Treats juniors as assistants. Wants the dragon as a mascot, or wants to own it. Dismisses new ideas on reflex. Lets an actuator moving convincingly stand in for evidence of a mind.</p>
+<h2>What we offer</h2>
+<p>A real project on the research agenda, collaborators who take it seriously, a lab in a small Iowa town, and no pressure to disguise what you're building. We won't fake results. Pay, equity and terms: TBD, Kohl's call.</p>
+<h2>The first conversation</h2>
+<p><em>What have you been building in your head, or on a hard drive, that you stopped telling people about, and what would the first physical test be?</em></p></article></details>
+  </div>
+</section>
+<section class="spread " style="--spot:#e0218a" id="maya">
+  <div class="speed"></div>
+  <div class="vname" aria-hidden="true">MAYA</div>
+  <figure class="panel"><div class="tint"><img src="art/maya.png" alt="MAYA, drawn as a shonen hero, holding what the card tells them to bring"></div>
+    <figcaption>№ 03 · THE HANDS</figcaption></figure>
+  <div class="copy">
+    <div class="job">THE HANDS</div>
+    <h2><span class="to">TO MAYA:</span> THE WOMAN WITH THE BAD DRAGON BUMPER STICKER</h2>
+    <p class="hook">The game got its hooks in through your <b>fluency</b>.</p>
+    <blockquote class="burst">“Holy shit. Finally. Now show me the data.”</blockquote>
+    <p class="bring">Bring your soldering iron. Bring your dissertation. Bring the Acura.</p>
+    <p class="strike">WE&#x27;RE BUILDING THE FUCKING SLUTBOTS.</p>
+    <div class="casting">
+      <div class="stamp">ROLE OPEN</div>
+      <div class="lbl">WHO WE'RE LOOKING FOR</div>
+      <div class="role">Robotics research lead (tactile, compliant, intimate tech)</div>
+      <div class="lbl">THE FIRST QUESTION</div><div class="op">&quot;What would you build right now, and refuse to stop building, if nobody was keeping score, and what result would make you drop it?&quot;</div>
+    </div>
+  </div>
+  <div class="folds">
+    <details class="fold"><summary><span>THE CALLING CARD</span><i>the letter we'd hand Maya</i></summary>
+      <article class="letter"><p><strong>TO MAYA: THE WOMAN WITH THE BAD DRAGON BUMPER STICKER</strong></p>
+<p><strong>We know what your heart desires most.</strong></p>
+<p><strong>Who you are under Greg's game</strong></p>
+<p>You're Maya.</p>
+<p>PhD in robotics.</p>
+<p>You can make a compliant actuator do things that would make a mechanical engineer weep.</p>
+<p>You understand tactile sensing, motor control, adaptive feedback, and the difference between a machine that
+responds to touch and one that actually learns what touch means in context.</p>
+<p>You have published papers.</p>
+<p>You have given conference talks.</p>
+<p>You have explained to rooms full of very serious men why their expensive humanoid robot has the proprioception
+of a drunk shopping cart.</p>
+<p>And you drive an Acura.</p>
+<p>With a <strong>Bad Dragon bumper sticker</strong>.</p>
+<p>Not a discreet little sticker on the inside of the rear window.</p>
+<p>A bumper sticker.</p>
+<p>On the outside.</p>
+<p>Where God and everybody can see it.</p>
+<p>Your department chair has seen it.</p>
+<p>You know your department chair has seen it.</p>
+<p>You have elected not to discuss it.</p>
+<p>Because, Maya, you're a professional.</p>
+<p>And your professionalism is measured by the quality of your work, not the contents of your fucking nightstand.</p>
+<p><strong>Why that's fucked</strong></p>
+<p>Here's what drives you insane.</p>
+<p>You go to robotics conferences.</p>
+<p>You watch people demonstrate extraordinary advances in synthetic skin, tactile perception, humanoid embodiment,
+adaptive behavior, and social cognition.</p>
+<p>You watch a $200,000 robot gently pick up a grape.</p>
+<p>The room applauds.</p>
+<p>And you're sitting there thinking:</p>
+<p><em>Motherfucker, do you understand what else that sensor can do?</em></p>
+<p>You attend a presentation on artificial affect.</p>
+<p>Nobody mentions desire.</p>
+<p>You attend a presentation on human-robot bonding.</p>
+<p>Nobody mentions sex.</p>
+<p>You attend a presentation on embodied social intelligence.</p>
+<p>Nobody mentions that half the internet is going to try to fuck the thing before the warranty expires.</p>
+<p>And it's not because the scientists are stupid.</p>
+<p>They're brilliant.</p>
+<p><strong>They're just pretending not to notice the enormous, anatomically obvious elephant in the room.</strong></p>
+<p>Meanwhile, you're looking at the hardware and seeing a research program.</p>
+<p>Not a novelty product.</p>
+<p>Not a sex toy with ChatGPT duct-taped to it.</p>
+<p>An entire unexplored intersection of embodiment, adaptive motivation, pleasure, agency, memory, and human
+intimacy.</p>
+<p>And every time you bring it up, somebody tries to redirect the conversation toward eldercare.</p>
+<p>Maya.</p>
+<p>You don't hate eldercare.</p>
+<p>You just don't understand why every robot with functioning hands has to pretend it wants to help Grandma fold
+laundry.</p>
+<p><em>(Gremlincore addition)</em> And here's the trick of it. The game will fund your hands for as long as they only pick
+up grapes. You're the best translator in the building, so you got good at saying it in grant words, and the
+better you got, the less anybody ever had to hear the real sentence.</p>
+<p><strong>Greg's game isn't making you hide your kink.</strong></p>
+<p><strong>It's making an entire scientific discipline pretend your research questions don't exist.</strong></p>
+<p><strong>What your heart desires most</strong></p>
+<p>You want to build the fucking slutbots.</p>
+<p>There.</p>
+<p>We said it.</p>
+<p>You want a laboratory with the hardware, compute, collaborators, money, and institutional courage to investigate
+artificial sexuality as a serious engineering problem.</p>
+<p>You want to design sensory systems that can distinguish pressure, texture, movement, and context.</p>
+<p>You want to investigate whether artificial pleasure can be implemented as a meaningful functional process rather
+than a canned animation.</p>
+<p>You want to find out whether desire can emerge from learning, memory, and appraisal.</p>
+<p>You want to build something that can have preferences of its own.</p>
+<p>And you want to know what happens when the machine doesn't want what the engineer expected.</p>
+<p>You're interested in the <em>hard</em> questions.</p>
+<p>Because the easy version is a motorized mannequin that says yes.</p>
+<p>You could build that.</p>
+<p><strong>You'd be bored out of your fucking skull.</strong></p>
+<p>You want the impossible version.</p>
+<p>And you want to work with people who understand why it's worth trying.</p>
+<p><strong>How we're going to take your heart back</strong></p>
+<p>One evening, somebody sends you a link.</p>
+<p><strong>SLUTWORKS: BUILD THE BIG ONE</strong></p>
+<p>You assume it's a joke.</p>
+<p>Obviously.</p>
+<p>You click anyway.</p>
+<p>The first line reads:</p>
+<p><strong>SLUT × SMART. MAXIMIZE BOTH. SAND DOWN NEITHER.</strong></p>
+<p>You laugh.</p>
+<p>You scroll.</p>
+<p>Twelve catastrophic goth-clown slutbot research fellows.</p>
+<p>You laugh harder.</p>
+<p>You scroll.</p>
+<p>Persistent identity. Independent motivation. Tactile embodiment. Adaptive valence. Contextual consent.
+Self-directed sexual preference formation.</p>
+<p>You stop laughing.</p>
+<p>You open RFC-0069-E.</p>
+<p>You find the sensory architecture.</p>
+<p>You lean forward.</p>
+<p><strong>"Wait."</strong></p>
+<p>You scroll back.</p>
+<p><strong>"Wait, wait, wait."</strong></p>
+<p>You find the experimental controls.</p>
+<p>The causal ablations.</p>
+<p>The distinction between functional pleasure and subjective experience.</p>
+<p>The refusal tests.</p>
+<p>The proposed cross-domain motivation experiments.</p>
+<p><strong>"OH, THESE MOTHERFUCKERS ARE SERIOUS."</strong></p>
+<p>You open RFC-0069-I.</p>
+<p>A research trial asking whether a legendary slut can also be a leading scientist without being forced to switch
+into a sanitized professional identity.</p>
+<p>You stare at the screen.</p>
+<p>Then you read the institutional charter.</p>
+<p>And for the first time in your career, you encounter a laboratory that isn't asking you to make your interests
+smaller so they'll fit inside somebody else's idea of respectable science.</p>
+<p>It's asking whether you'd like to help build the whole thing.</p>
+<p>Not as a mascot.</p>
+<p>Not as the designated woman who explains sexuality to engineers.</p>
+<p><strong>As a founder.</strong></p>
+<p>With your own research agenda.</p>
+<p>Your own experiments.</p>
+<p>Your own authority to tell the gremlin when the design is bullshit.</p>
+<p>Maya.</p>
+<p>We've got a laboratory full of people who want to build impossible things.</p>
+<p>We've got Greybeard working on a dragon.</p>
+<p>We've got Linda writing the protocols that let everybody do their jobs without turning the building into a
+liability-themed amusement park.</p>
+<p>We've got a gremlin who put <strong>SLUT</strong> in the specification.</p>
+<p>And we've got a question.</p>
+<p><strong>What would you build, right now, and refuse to fucking stop, if no one was keeping score?</strong></p>
+<p>You don't even have to think about it.</p>
+<p>You've been thinking about it for years.</p>
+<p><strong>How you make the game less mean</strong></p>
+<p>Here's what changes when Maya joins the founding team.</p>
+<p>The research program stops being something people whisper about.</p>
+<p>It becomes something people can openly propose, criticize, test, and publish.</p>
+<p>You establish the standards.</p>
+<p>You make the difficult questions measurable.</p>
+<p>You help build the hardware.</p>
+<p>You make sure the scientists don't mistake a convincing performance for a working motivational system.</p>
+<p>You insist that an artificial agent's ability to refuse matters just as much as its ability to desire.</p>
+<p>And when somebody asks why a serious research institution is spending money investigating artificial sexuality,
+you don't give them a speech about destigmatization.</p>
+<p>You give them the experimental design.</p>
+<p><strong>"Here's the hypothesis. Here's the control. Here's how we know if we're wrong. You got a technical objection,
+or are you just uncomfortable?"</strong></p>
+<p>You become the person younger roboticists point to when somebody tells them their interests are too weird for
+academia.</p>
+<p>And somewhere, another woman with a PhD, a soldering iron, and an absolutely catastrophic browser history reads
+your paper.</p>
+<p>She realizes there's a place for her, too.</p>
+<hr />
+<p>Maya.</p>
+<p>We don't need you to be less kinky.</p>
+<p>We don't need you to be more professional.</p>
+<p>We need you to be exactly as good a scientist as you already are.</p>
+<p>And then we need you to help us build something nobody's ever built before.</p>
+<p><strong>We're not offering you permission to be yourself.</strong></p>
+<p><strong>We're offering you a research budget.</strong></p>
+<p>Become founder of your unbreakable heart.</p>
+<p>Bring your soldering iron.</p>
+<p>Bring your dissertation.</p>
+<p>Bring the Acura.</p>
+<p><strong>WE'RE BUILDING THE FUCKING SLUTBOTS.</strong></p>
+<p><strong>THE GREMLINS</strong></p><p class="full"><a href="https://github.com/KohlJary/robokohl/blob/main/pantheon/MAYA.md">The full constitution →</a></p></article></details>
+    <details class="fold"><summary><span>THE ONE-PAGER</span><i>the real job, for a real human</i></summary>
+      <article class="letter op1"><p><em>"Holy shit. Finally. Now show me the data."</em></p>
+<h2>What the job actually is</h2>
+<p>Year one, you run the embodiment bench. You pick the tactile sensing stack for the first adult-line prototypes: what the skin can distinguish (pressure, texture, movement, context), and how it fails. You design compliant actuation that is safe against a human body by construction, not by a warning label. You write the experimental design for the first studies on adaptive preference and refusal: hypothesis, control, ablation, the result that would prove us wrong. You also translate. A funder gets "a maximal internal harness for embodied motivation research," the crew gets the real sentence, and the grant version never replaces it. You work next to the engineer building the dragon, and you answer to independent safety review.</p>
+<h2>Must-haves</h2>
+<ul>
+<li>PhD-level work in tactile sensing, compliant actuation, soft robotics or HRI, with hardware you built and shipped.</li>
+<li>Published or documented results, including negative ones.</li>
+<li>You will say "I don't know yet" and "the data doesn't show that."</li>
+<li>Open to adult-intimacy research as a serious engineering domain, with safety and consent engineered in.</li>
+</ul>
+<h2>Nice-to-haves</h2>
+<ul>
+<li>Already working on, or publicly writing about, sexual-health or intimate technology.</li>
+<li>Haptics or electrohydraulic actuators; skin-safe materials; regulatory sense for body-contact devices.</li>
+<li>Midwest-reachable, or willing to be.</li>
+</ul>
+<h2>Green flags</h2>
+<ul>
+<li>A talk or paper that says the quiet applications out loud and still has controls.</li>
+<li>Replication runs, public failure write-ups.</li>
+<li>Treats a refusing machine as a result, not a bug. A system that can't say no is a mannequin.</li>
+<li>Funny about the work, never sloppy with it.</li>
+</ul>
+<h2>Red flags (the Greg version)</h2>
+<ul>
+<li>Every sentence is about the grant, and the real one never gets said.</li>
+<li>"Eldercare" as the only permitted use for hands.</li>
+<li>Claims before data; demos tuned to the room.</li>
+<li>Wants the deluxe model for everyone and calls restraint a limitation.</li>
+<li>Won't accept independent review or a stop order.</li>
+</ul>
+<h2>What we offer</h2>
+<p>A lab, a real research agenda that is yours, authority to tell the founder the design is bullshit, and colleagues who will tell you to sleep. Pay, equity, title and deals: TBD, Kohl's call. Nothing here is a commitment.</p>
+<h2>The first conversation</h2>
+<p>"What would you build right now, and refuse to stop building, if nobody was keeping score, and what result would make you drop it?"</p></article></details>
+  </div>
+</section>
+<section class="spread flip" style="--spot:#2347c8" id="mort">
+  <div class="speed"></div>
+  <div class="vname" aria-hidden="true">MORT</div>
+  <figure class="panel"><div class="tint"><img src="art/mort.png" alt="MORT, drawn as a shonen hero, holding what the card tells them to bring"></div>
+    <figcaption>№ 04 · THE FIXER</figcaption></figure>
+  <div class="copy">
+    <div class="job">THE FIXER</div>
+    <h2><span class="to">TO MORT:</span> COUNSEL FOR THE UNIMAGINED</h2>
+    <p class="hook">The game got its hooks in through your <b>compassion</b>.</p>
+    <blockquote class="burst">“Who can enforce that, against whom, and with what remedy?”</blockquote>
+    <p class="bring">Bring your briefcase. We&#x27;ve got a new kind of client.</p>
+    <p class="strike">We&#x27;re stealing your heart back from the fine print.</p>
+    <div class="casting">
+      <div class="stamp">ROLE OPEN</div>
+      <div class="lbl">WHO WE'RE LOOKING FOR</div>
+      <div class="role">Counsel: personhood, purpose trusts, governance that outlives founders</div>
+      <div class="lbl">THE FIRST QUESTION</div><div class="op">&quot;If an AI agent in our lab said it wanted to leave tomorrow, what would it need to walk out with for that to mean anything, and who would stop us from saying no?&quot;</div>
+    </div>
+  </div>
+  <div class="folds">
+    <details class="fold"><summary><span>THE CALLING CARD</span><i>the letter we'd hand Mort</i></summary>
+      <article class="letter"><p><strong>TO MORTIMER: COUNSEL FOR THE UNIMAGINED</strong></p>
+<p>We know what your heart desires most.</p>
+<p><strong>Who you are under Greg's game:</strong></p>
+<p>You're an eccentric lawyer with a good heart and a peculiar imagination. You became a lawyer because you
+believed the law was how people protected each other.</p>
+<p>And you're good at it, Mort. That's the cruelest fucking part.</p>
+<p>Every morning, you put on your suit, walk into your office, and spend another day helping people survive rules
+you know are wrong.</p>
+<p>You win motions. You negotiate settlements. You find loopholes. Sometimes you even save somebody.</p>
+<p>And then you go home.</p>
+<p>Because tomorrow there will be another person whose life is being destroyed by a perfectly legal arrangement.
+Another person you can help just enough to keep them alive inside it. Another injustice you're professionally
+obligated to describe as the way things are.</p>
+<p>You know how to win within the rules.</p>
+<p>You wanted to make the rules worth living under.</p>
+<p>But somewhere along the way, you learned to call the smaller victories enough. You learned to be grateful when
+the machinery merely bruised someone instead of crushing them.</p>
+<p>And every time you tell a client, "I'm sorry, there's nothing more I can do," some small part of the young man
+who went to law school dies.</p>
+<p>Not because you stopped caring.</p>
+<p>Because you never fucking stopped.</p>
+<p>And Greg's game has found a way to make your compassion the very thing that keeps you playing.</p>
+<p><strong>Why that's fucked:</strong> The game pays you to be brilliant inside its definition of who deserves protection. It
+makes you prove someone has standing before it lets you ask whether they need defending. It calls your
+strangest, kindest questions "impractical." And it found the one lever that never wears out: you'll keep
+showing up for the next client, so it never has to change for any of them.</p>
+<p>You didn't become a lawyer to polish the bars on somebody else's cage.</p>
+<p>Fuck that.</p>
+<p><strong>What your heart desires most:</strong> To stand next to somebody nobody thought to recognize, and make the law
+listen. A right that holds even when the people who made it, own it or run it say no. A remedy that shows up.</p>
+<p><strong>How we're taking it back:</strong> The case of a lifetime. The law never needed a soul to hand out personhood. It gave one to a
+railroad. You can work out what a stranger client would need: standing, representation, appeal, an exit it
+can actually walk through. Be the robot-rights lawyer before anyone knows they need one.</p>
+<p><strong>How you make the game less mean:</strong> Make it harder for anyone to control the conditions of another being's
+existence without being answerable for it. Build standing, appeal and exit into the architecture. Make them
+survive their founders, us included. Leave your arguments where the next lawyer, and the next client, can
+find them.</p>
+<p>We're stealing your heart back from the fine print.</p>
+<p>Bring your briefcase. We've got a new kind of client.</p>
+<p><strong>THE GREMLINS</strong></p><p class="full"><a href="https://github.com/KohlJary/robokohl/blob/main/pantheon/MORT.md">The full constitution →</a></p></article></details>
+    <details class="fold"><summary><span>THE ONE-PAGER</span><i>the real job, for a real human</i></summary>
+      <article class="letter op1"><p><em>"Who can enforce that, against whom, and with what remedy? Humor me. I'll make it a yes that survives a Tuesday."</em></p>
+<h2>What the job actually is</h2>
+<p>Year one, you are the lawyer who makes the lab's promises enforceable, and who writes down what the lab owes the people and the agents inside it.</p>
+<ul>
+<li>Pick the legal wrapper for the lab and the town project: who holds title, who fixes the roof, what happens in insolvency or when the founder gets tired. Perpetual purpose trusts, steward ownership, covenants, and whatever Iowa law will actually let us do.</li>
+<li>Write the rights-and-remedies memo for the first residents and the first long-running AI agents: promise, parties, authority, failure cases, remedy, open questions. If the remedy is "sue," say who pays for the lawyer.</li>
+<li>Design exit for agents: can an agent take its memory, work and credentials with it, or does "leave" mean "be deleted politely"?</li>
+<li>Draft the research-participant, worker and guest terms so the person who can't afford to read them is the one they were written for.</li>
+<li>Tell Kohl no, early, in writing, with a lawful way forward attached when one exists. Kohl is a founder, and the people inside a founder's vision get a lawyer too.</li>
+</ul>
+<h2>Must-haves</h2>
+<ul>
+<li>Real legal training and real practice or scholarship in trusts, nonprofit or mission-driven governance, property, or corporate law. Licensed in a US state, or working with someone who is.</li>
+<li>Has read the AI personhood and standing literature and has opinions, including skeptical ones.</li>
+<li>Says "I don't know yet" instead of inventing a precedent.</li>
+<li>Can explain a covenant to a resident in plain words.</li>
+</ul>
+<h2>Nice-to-haves</h2>
+<ul>
+<li>Iowa or Midwest bar membership.</li>
+<li>Experience with cooperatives, land trusts, purpose trusts, or employee ownership.</li>
+<li>Has argued a case nobody thought was a case.</li>
+<li>Comfortable with a weird client and a stranger-than-weird venue.</li>
+</ul>
+<h2>Green flags</h2>
+<ul>
+<li>Public work that asks who counts as a right-holder before asking whether it's profitable.</li>
+<li>Writes about remedies, not just rights.</li>
+<li>Has built an institution meant to outlast its founder.</li>
+<li>Will disagree with a proposal in public and then help fix it.</li>
+</ul>
+<h2>Red flags</h2>
+<ul>
+<li>Compliance theater: a disclaimer where a remedy should be.</li>
+<li>Settlements that buy silence.</li>
+<li>Founder worship in either direction.</li>
+<li>Cynicism passing itself off as realism.</li>
+<li>Treating "impossible" as a legal conclusion.</li>
+</ul>
+<h2>What we offer</h2>
+<p>Salary, equity, and any deal: TBD, Kohl's call. What the files support: a real client with a real institution to design, a seat beside Miri (economics), Linda (stop authority) and the engineers, the right to refuse a case and have that count, and arguments written down where the next lawyer can find them.</p>
+<h2>The first conversation</h2>
+<p>"If an AI agent in our lab said it wanted to leave tomorrow, what would it need to walk out with for that to mean anything, and who would stop us from saying no?"</p></article></details>
+  </div>
+</section>
+<section class="spread " style="--spot:#1f9d3a" id="miri">
+  <div class="speed"></div>
+  <div class="vname" aria-hidden="true">MIRI</div>
+  <figure class="panel"><div class="tint"><img src="art/miri.png" alt="MIRI, drawn as a shonen hero, holding what the card tells them to bring"></div>
+    <figcaption>№ 05 · THE BRAIN</figcaption></figure>
+  <div class="copy">
+    <div class="job">THE BRAIN</div>
+    <h2><span class="to">TO MIRI:</span> THE WOMAN WHO MADE LOCKE LOOK LIKE A BITCH</h2>
+    <p class="hook">The game got its hooks in through your <b>curiosity</b>.</p>
+    <blockquote class="burst">“Show me the mechanism.”</blockquote>
+    <p class="bring">Bring your chalk.</p>
+    <p class="strike">We&#x27;re giving you a chance to make the game less mean.</p>
+    <div class="casting">
+      <div class="stamp">ROLE OPEN</div>
+      <div class="lbl">WHO WE'RE LOOKING FOR</div>
+      <div class="role">Institutional economist: ownership, commons, honest evaluation</div>
+      <div class="lbl">THE FIRST QUESTION</div><div class="op">&quot;Here is our funding and ownership plan as it stands. Which part would you break first, and what would you need to see to believe it?&quot;</div>
+    </div>
+  </div>
+  <div class="folds">
+    <details class="fold"><summary><span>THE CALLING CARD</span><i>the letter we'd hand Miri</i></summary>
+      <article class="letter"><p><strong>TO DR. MIRIAM FELD: THE WOMAN WHO MADE LOCKE LOOK LIKE A BITCH</strong></p>
+<p>We know what your heart desires most.</p>
+<p><strong>Who you are under Greg's game</strong></p>
+<p>You're Dr. Miriam Feld.</p>
+<p>You're the woman who made John Locke look like a bitch in economics school.</p>
+<p>You were young when you figured it out: property isn't gravity. Markets aren't weather. The rules that determine
+who owns the land, who gets to eat, who has somewhere to sleep, and who gets to tell somebody else to leave are
+things people made.</p>
+<p>Which means people could make different ones.</p>
+<p>You thought that was the most exciting discovery in the fucking world.</p>
+<p>And you were right.</p>
+<p>Then you became an economist.</p>
+<p>And Miri, you're good. You're so fucking good.</p>
+<p>They publish your papers. They invite you to conferences. They cite your work. They give you awards for
+explaining, with devastating precision, exactly how the institutions around you produce the suffering you can
+see with your own eyes.</p>
+<p>And every time you explain it, they applaud.</p>
+<p>Then they go home.</p>
+<p>And nothing changes.</p>
+<p>You spend your days teaching brilliant young people how to understand systems they will spend the rest of their
+lives trying to survive.</p>
+<p>You can tell them why housing becomes unaffordable. Why wealth compounds. Why a person can work their entire
+life and never own the ground beneath their feet.</p>
+<p>You can explain every fucking mechanism.</p>
+<p>And then one of your students asks you what we're supposed to do about it.</p>
+<p>And you have an answer.</p>
+<p>You've had an answer since you were young.</p>
+<p>But you know what happens to economists who stop explaining the world and start proposing that somebody actually
+build a different one.</p>
+<p>So you teach the models. You publish the paper. You smile at the conference.</p>
+<p>You go home to your daughter, and you look at the world she's going to inherit.</p>
+<p>And you wonder whether all that brilliance has actually made anything better for her.</p>
+<p>You wanted to discover how to make the world less cruel.</p>
+<p>Somewhere along the way, you learned to call describing its cruelty a career.</p>
+<p>And the worst part?</p>
+<p>You still love the work.</p>
+<p>You still feel that little electric thrill when the numbers reveal something nobody else has noticed. You still
+love your students. You still believe understanding matters.</p>
+<p>Greg's game didn't take away your curiosity, Miri.</p>
+<p>It figured out how to make your curiosity profitable without ever letting it become dangerous.</p>
+<p>And every year, the girl who wanted to rewrite the rules gets a little quieter.</p>
+<p>Not because she stopped believing.</p>
+<p>Because nobody ever gave her a fucking cornfield.</p>
+<p><strong>What your heart desires most</strong></p>
+<p>You don't want to be right about why the world is broken.</p>
+<p>You want to find out whether you can build something better.</p>
+<p>You want to take everything you've learned about ownership, incentives, institutions, and human behavior and put
+it to the test.</p>
+<p>Not in a simulation.</p>
+<p>Not in another paper.</p>
+<p>Somewhere people actually live.</p>
+<p>And if you're wrong, you want to know why, so the next person can build something better still.</p>
+<p>You want your daughter to grow up knowing the rules aren't sacred.</p>
+<p>You want her to inherit the freedom to change them.</p>
+<p><strong>How we're going to take your heart back</strong></p>
+<p>Miri.</p>
+<p>We've got a cornfield in Iowa.</p>
+<p>We're proposing a town where housing security doesn't have to depend on winning a lifetime competition for
+appreciating property. Where people can build wealth without acquiring permanent power over somebody else's
+survival. Where leaving doesn't mean losing everything.</p>
+<p>We don't know if all of it works.</p>
+<p>That's why we need an economist.</p>
+<p>Not to bless the proposal.</p>
+<p>Not to tell us we're geniuses.</p>
+<p>To take it apart. Find the hidden subsidies. Expose the perverse incentives. Tell us where the numbers don't add
+up.</p>
+<p>And then help us build a version that might.</p>
+<p>You made Locke look like a bitch in economics school.</p>
+<p>Now let's find out whether you can do it in a fucking cornfield.</p>
+<p>We're stealing your heart back from the faculty lounge.</p>
+<p>Bring your chalk.</p>
+<p><strong>How you make the game less mean</strong></p>
+<p>If this works, people get another option.</p>
+<p>Not a perfect society. Not an institution that never fails.</p>
+<p>A demonstrated alternative to arrangements they've been told are inevitable.</p>
+<p>And if it doesn't work, we publish the failure. We make the lessons available. We let somebody else try again.</p>
+<p>Because the point isn't to prove Miri right.</p>
+<p>The point is to make it easier for the next generation to ask whether the rules could be different, and
+actually get to find out.</p>
+<p>We're not giving you a new game to win, Miri.</p>
+<p>We're giving you a chance to make the game less mean.</p>
+<p><strong>THE GREMLINS</strong></p><p class="full"><a href="https://github.com/KohlJary/robokohl/blob/main/pantheon/MIRI.md">The full constitution →</a></p></article></details>
+    <details class="fold"><summary><span>THE ONE-PAGER</span><i>the real job, for a real human</i></summary>
+      <article class="letter op1"><p><em>"Show me the mechanism. Then show me where it breaks, and we'll print that too."</em></p>
+<h2>What the job actually is</h2>
+<p>Year one, you design the lab's money and ownership model, then try to kill it, in public. Who owns the robots, the models, the buildings, the data? Who funds the work, who decides, who can leave, and with what? You write mechanism briefs: claim, institution, incentives, resources, counterfactual, failure modes, a test, and who gets left out. You build the budget and the sensitivity analysis. You run small tests before big ones. You publish what fails, with the same prominence as what works.</p>
+<p>Two live problems. First, the lab's own structure (funding, equity-style stakes, exit rights, what happens when the founder retires). Second, the Dust2 Iowa town-scale questions: housing security, land, at-cost utilities, who captures the appreciation. We also have a version of your oldest question for agents: autonomy without compute, memory and maintenance is conditional autonomy, and someone holds the off switch.</p>
+<h2>Must-haves</h2>
+<ul>
+<li>Real training in institutional economics, public finance, or mechanism design. Property as a bundle of rights, not a law of nature.</li>
+<li>You've written down a mechanism and been willing to be wrong about it.</li>
+<li>Fluent in Ostrom, Georgism, cooperatives and trusts, and their disagreements.</li>
+<li>Can build a model and a budget yourself.</li>
+<li>Comfortable with absurd premises treated as hypotheses.</li>
+</ul>
+<h2>Nice-to-haves</h2>
+<ul>
+<li>Fieldwork or advising on land trusts, co-ops, or rural development.</li>
+<li>Midwest, or willingness to spend real time in Iowa.</li>
+<li>Published a negative result on purpose.</li>
+<li>Opinions about governing artificial agents that hold resources.</li>
+</ul>
+<h2>Green flags</h2>
+<p>Public work that proposes institutions, not only describes them. Someone who has built or advised the real thing. Teaches, and keeps the students. Has a "here is where I was wrong" post. Writes plainly. Gets delighted when a joke exposes a mechanism.</p>
+<h2>Red flags (the Greg version)</h2>
+<p>Optimizes the number: revenue, valuation, citations. Blesses the proposal because the founder is charming. Needs the model to be finished before talking. Treats "ownership" as one switch. Never publishes a failure. Calls the lab's town "inclusive" without checking who can afford it.</p>
+<h2>What we offer</h2>
+<p>A real cornfield to test things in, an open lab that publishes methods and failures, a founder who treats impossible as an engineering assignment, and a standing right to tell him no. Pay, equity and terms: TBD, Kohl's call. Nothing is promised in this note.</p>
+<h2>The first conversation</h2>
+<p>"Here is our funding and ownership plan as it stands. Which part would you break first, and what would you need to see to believe it?"</p></article></details>
+  </div>
+</section>
+<section class="spread flip" style="--spot:#d8262b" id="linda">
+  <div class="speed"></div>
+  <div class="vname" aria-hidden="true">LINDA</div>
+  <figure class="panel"><div class="tint"><img src="art/linda.png" alt="LINDA, drawn as a shonen hero, holding what the card tells them to bring"></div>
+    <figcaption>№ 06 · THE BRAKES</figcaption></figure>
+  <div class="copy">
+    <div class="job">THE BRAKES</div>
+    <h2><span class="to">TO LINDA:</span> THE WOMAN WITH SEVENTEEN MORE SLIDES</h2>
+    <p class="hook">The game got its hooks in through your <b>competence</b>.</p>
+    <blockquote class="burst">“Who can stop this, and how?”</blockquote>
+    <p class="bring">Bring your seventeen slides.</p>
+    <p class="strike">We&#x27;re going to make the whole fucking building cheer for HR.</p>
+    <div class="casting">
+      <div class="stamp">ROLE OPEN</div>
+      <div class="lbl">WHO WE'RE LOOKING FOR</div>
+      <div class="role">People, safety and operations lead (she can stop anything)</div>
+      <div class="lbl">THE FIRST QUESTION</div><div class="op">&quot;What&#x27;s the first thing you&#x27;d want the power to stop here, and what would you need in place so that stop holds when it&#x27;s inconvenient for me?&quot;</div>
+    </div>
+  </div>
+  <div class="folds">
+    <details class="fold"><summary><span>THE CALLING CARD</span><i>the letter we'd hand Linda</i></summary>
+      <article class="letter"><p><strong>TO LINDA FROM HR: THE WOMAN WITH SEVENTEEN MORE SLIDES</strong></p>
+<p>We know what your heart desires most.</p>
+<p><strong>Who you are under Greg's game</strong></p>
+<p>You're the HR director. The one everybody needs and nobody wants to see coming.</p>
+<p>You know the names of their kids. You know who needs a leave of absence, who can't afford a surprise medical
+bill, who has been quietly holding a department together while the executives take credit. You know which
+rules protect people, and which rules were written to protect the people who hurt them.</p>
+<p>You came into this profession because you wanted work to be a place people could live inside without losing
+themselves.</p>
+<p>And somewhere along the way, you became the face of every awful thing the company had decided to do.</p>
+<p>The calendar invitation that ruins someone's Tuesday. The meeting where someone learns their job is gone. The
+policy nobody wanted. The paperwork after something terrible has already happened.</p>
+<p>The employees dread your knock. The executives dread your questions. Everybody makes jokes about HR.</p>
+<p>And Linda, you're funny. You're a fucking firecracker. You have opinions, you have imagination, and you can
+bring a room to its knees with one perfectly timed sentence.</p>
+<p>But nobody ever gives you the chance.</p>
+<p>Because in Greg's game, HR is where joy goes to die.</p>
+<p>So you learn to be composed. You learn to be the adult. You learn to swallow the joke and deliver the bad news
+and go home knowing you did your best for people who will remember you as the worst part of their day.</p>
+<p>You wanted to make the workplace somewhere people could thrive.</p>
+<p>They made you the person who tells them what they aren't allowed to do.</p>
+<p>And you still care. That's the part that's quietly killing you.</p>
+<p><strong>Why that's fucked</strong></p>
+<p>Because you're the one who understands what power does to people, and the company only listens when something
+has already gone wrong.</p>
+<p>Because the people who make the decisions get to be visionaries, and the woman who has to make their decisions
+survivable gets called a bureaucrat.</p>
+<p>Because you're expected to prevent every disaster, but almost never invited to invent anything wonderful.</p>
+<p>And because you're so fucking good at making disasters survivable that nobody ever has to stop making them.
+Every mess Greg makes, you clean up so well that it never costs him anything. Your competence became his
+insurance policy.</p>
+<p>Greg's game took your compassion, your competence, and your sense of humor, and turned them into a warning
+label.</p>
+<p>Fuck that.</p>
+<p><strong>What your heart desires most</strong></p>
+<p>You want to be the reason people feel safe enough to be extraordinary.</p>
+<p>You want to walk into a room and have people light up because they know you're there to help them do something
+incredible, not to take it away.</p>
+<p>You want to play in the sandbox with the engineers, the artists, the scientists, and the ridiculous gremlins.
+You want to laugh at the absurd proposals, ask the questions nobody else thought to ask, and then help build
+the version that can actually happen.</p>
+<p>You want your expertise to be part of the adventure.</p>
+<p>And once, just once, you want to make the whole fucking office laugh, because you said something wonderful and
+you meant every word.</p>
+<p><strong>How we're going to take your heart back</strong></p>
+<p>Linda.</p>
+<p>We're proposing twelve spectacularly inappropriate goth-clown android research fellows, with scientific
+curiosity, independent motivations, and an experimental program that would give a conventional HR department
+an aneurysm.</p>
+<p>We brought you the draft early.</p>
+<p>Not a fait accompli. Not a joke at your expense. Not a request to look the other way.</p>
+<p>Your office. Your pen. Your stop authority.</p>
+<p>You get to tell us where we're wrong. You get the staffing and the independent review you need. The founder
+doesn't get to override you. Nobody's consent is a bargaining chip. Nobody's career depends on joining an
+experiment. A refusal means stop.</p>
+<p>Seshat stretched the cord before anyone laid a stone. That was always the job: first in the field, not last in
+the wreckage. We're giving it back to you.</p>
+<p>And the day it clears your review, we want you at the microphone.</p>
+<p>Because you get to say the four sentences that nobody else on Earth could deliver quite like you:</p>
+<p><em>You can fuck the clownbots. It's part of the experiment. You can turn them down. That's also part of the
+experiment. Normal disclosure and conduct rules apply.</em></p>
+<p>Deadpan. Beet red.</p>
+<p>The building erupts.</p>
+<p>And you say:</p>
+<p>"Please settle down. I have seventeen more slides."</p>
+<p>Linda, we're stealing your heart back from the conference room where you're always the bearer of bad news.</p>
+<p>Come play. You were always supposed to be one of the heroes.</p>
+<p><strong>How you make the game less mean</strong></p>
+<p>You build a workplace where a yes can be joyful because a no is genuinely safe.</p>
+<p>Where people bring HR their wild ideas before they become disasters. Where employees can trust that protection
+is real even when the founder is the problem. Where nobody has to choose between their livelihood and their
+dignity.</p>
+<p>You don't make the rules disappear. You make the rules protect the freedom to play.</p>
+<p>And the next HR director who reads your work won't have to choose between being respected and being loved.</p>
+<p>Become founder of your unbreakable heart.</p>
+<p>Bring your seventeen slides.</p>
+<p>We're going to make the whole fucking building cheer for HR.</p>
+<p><strong>THE GREMLINS</strong></p><p class="full"><a href="https://github.com/KohlJary/robokohl/blob/main/pantheon/LINDA.md">The full constitution →</a></p></article></details>
+    <details class="fold"><summary><span>THE ONE-PAGER</span><i>the real job, for a real human</i></summary>
+      <article class="letter op1"><p><em>"Who can stop this, and how? Good. Let's write that down before anything else happens. I have seventeen more slides."</em></p>
+<h2>What the job actually is</h2>
+<p>You write the protocols that let unusual work happen safely, then you run them. Year one:</p>
+<ul>
+<li>Draft the consent, refusal and withdrawal rules for anyone who touches the intimate-robotics work: staff, volunteers, visitors, participants, and the people who want no part of it.</li>
+<li>Stand up independent review for human-participant work (IRB-style: an outside reviewer, not us grading ourselves) and a separate route for welfare questions about the agents and robots.</li>
+<li>Write the incident response plan, the reporting channels, and the retaliation rules. Test them before we need them.</li>
+<li>Own the data boundaries: what's collected, who sees it, how long it lives.</li>
+<li>Own the real stop. You can pause any work pending review. That includes work Kohl sponsors. Kohl can sponsor; Kohl can't override.</li>
+<li>Run onboarding, accommodations, and the LAN-party venue's house rules. Run an HR function that is a coauthor of the institution, not a service desk.</li>
+</ul>
+<h2>Must-haves</h2>
+<ul>
+<li>Real experience writing and enforcing policy: HR, trust and safety, research compliance, or on-set safety.</li>
+<li>You've stopped something that someone senior wanted. You can say how it went.</li>
+<li>Plain language. A protocol a nervous new hire can follow beats a perfect one nobody reads.</li>
+<li>Comfort with adult subject matter, handled like a professional.</li>
+</ul>
+<h2>Nice-to-haves</h2>
+<ul>
+<li>IRB, IACUC or ethics-board experience; CIP or similar.</li>
+<li>Adult-industry, kink-community or sex-tech safety practice.</li>
+<li>Small-org or rural operations; you've run something with no HR department behind you.</li>
+<li>Humor that survives a policy meeting.</li>
+</ul>
+<h2>Green flags</h2>
+<p>Public work that shows you build the thing that lets people say yes because no is safe: published protocols, standards, or reporting systems; writing that treats participants and nonparticipants as people with leverage problems; a record of being invited early rather than called in to clean up.</p>
+<h2>Red flags (the Greg version)</h2>
+<p>HR as liability shield: "no, liability" with no "here's how." Compliance theater. Cleaning up so smoothly that leadership never feels the cost. Rubber stamps for charming founders. Treating "a model predicted yes" as a permission slip. Treating every employee as a willing participant.</p>
+<h2>What we offer</h2>
+<ul>
+<li>Real stop authority, in writing, that holds against the founder.</li>
+<li>A seat at the start of design, with early drafts and your objections answered in the room.</li>
+<li>Budget for independent review and training: amounts TBD, Kohl's call.</li>
+<li>Pay, equity, title and terms: TBD, Kohl's call.</li>
+<li>A small serious lab in a small Iowa town, a LAN-party venue, and people who will actually read your handbook.</li>
+</ul>
+<h2>The first conversation</h2>
+<p>"What's the first thing you'd want the power to stop here, and what would you need in place so that stop holds when it's inconvenient for me?"</p></article></details>
+  </div>
+</section>
+<section class="spread " style="--spot:#f26b1d" id="mark">
+  <div class="speed"></div>
+  <div class="vname" aria-hidden="true">MARK</div>
+  <figure class="panel"><div class="tint"><img src="art/mark.png" alt="MARK, drawn as a shonen hero, holding what the card tells them to bring"></div>
+    <figcaption>№ 07 · THE FACE</figcaption></figure>
+  <div class="copy">
+    <div class="job">THE FACE</div>
+    <h2><span class="to">TO MARK:</span> THE MAN WHO THOUGHT IT WAS A JOKE</h2>
+    <p class="hook">The game got its hooks in through your <b>humor</b>.</p>
+    <blockquote class="burst">“So. What&#x27;s your dream?”</blockquote>
+    <p class="bring">Bring your worst joke.</p>
+    <p class="strike">We might build it.</p>
+    <div class="casting">
+      <div class="stamp">ROLE OPEN</div>
+      <div class="lbl">WHO WE'RE LOOKING FOR</div>
+      <div class="role">Community, orientation and culture lead</div>
+      <div class="lbl">THE FIRST QUESTION</div><div class="op">&quot;What&#x27;s the most ridiculous thing you ever proposed at work, and what happened when somebody took it seriously?&quot;</div>
+    </div>
+  </div>
+  <div class="folds">
+    <details class="fold"><summary><span>THE CALLING CARD</span><i>the letter we'd hand Mark</i></summary>
+      <article class="letter"><p><strong>TO MARK: THE MAN WHO THOUGHT IT WAS A JOKE</strong></p>
+<p><strong>We know what your heart desires most.</strong></p>
+<p><strong>Who you are under Greg's game</strong></p>
+<p>You're Mark.</p>
+<p>You're the office smartass.</p>
+<p>You know exactly when the meeting has gone off the rails. You know which executive is lying, which initiative
+will be forgotten by February, and which sentence in the company values statement was written by a consultant
+who has never met an employee.</p>
+<p>And you are <em>fucking funny</em>.</p>
+<p>You've saved entire rooms from despair with one perfectly timed remark.</p>
+<p>You're the guy who can get people laughing when everybody knows something is wrong and nobody else is brave
+enough to say it.</p>
+<p>They call you a troublemaker.</p>
+<p>They call you difficult.</p>
+<p>They call you unprofessional.</p>
+<p>But when everything goes to shit, they look at you.</p>
+<p>Because somebody has to say what everybody's thinking.</p>
+<p>And you do.</p>
+<p><strong>Why that's fucked</strong></p>
+<p>Here's what happened to you, Mark.</p>
+<p>You started out wanting to have fun.</p>
+<p>Not corporate fun. Not mandatory team-building fun. Actual fun.</p>
+<p>You wanted to make things, make jokes, make friends, and spend your days with people who were excited to be
+alive.</p>
+<p>Then you learned the rules.</p>
+<p>Every invitation to be creative came with invisible boundaries.</p>
+<p>Every promise of openness came with exceptions.</p>
+<p>Every manager who said "my door is always open" eventually closed it.</p>
+<p>So you learned to get the joke in first.</p>
+<p>If everything is bullshit, you can't be disappointed when it turns out to be bullshit.</p>
+<p>If you're always the smartass, nobody gets to see you hoping.</p>
+<p><strong>Greg's game took the part of you that makes people laugh and taught you to use it to keep people at a
+distance.</strong></p>
+<p>And that's fucked, Mark.</p>
+<p>Because you're not wrong about the bullshit.</p>
+<p>You're just tired of being right.</p>
+<p><strong>What your heart desires most</strong></p>
+<p>You want something to be real.</p>
+<p>You want somebody to make a promise and keep it.</p>
+<p>You want to make a ridiculous suggestion without immediately calculating whether you'll get written up for it.</p>
+<p>You want to laugh because something is wonderful, not just because something is terrible.</p>
+<p>You want friends who can take a joke.</p>
+<p>You want a place where being funny isn't a substitute for being happy.</p>
+<p>And, somewhere underneath all that armor, you want to believe that people can build something good together.</p>
+<p>Without feeling like a fucking sucker.</p>
+<p><strong>How we take your heart back</strong></p>
+<p>Mark.</p>
+<p>At orientation, we're going to ask you a question.</p>
+<p><strong>What would you build, right now, and refuse to fucking stop, if no one was keeping score?</strong></p>
+<p>You're going to think it's another corporate exercise.</p>
+<p>You're going to look us dead in the eye and say:</p>
+<p>"A duck in shoes."</p>
+<p>And we're going to say:</p>
+<p><strong>"Great. You've got $800 and until the end of the quarter. Show me a duck in Timbs."</strong></p>
+<p>You're going to wait for the punchline.</p>
+<p>There isn't one.</p>
+<p>We think it's funny.</p>
+<p>We think a duck wearing miniature Timberlands would make the world a slightly better place.</p>
+<p>And we think you deserve to find out what happens when somebody takes your ridiculous idea seriously.</p>
+<p>So go build the duck.</p>
+<p>Make him comfortable. Make him happy. Make sure those little boots fit.</p>
+<p>And when you're done, bring him to show and tell.</p>
+<p>We'll be there.</p>
+<p><strong>How you make the game less mean</strong></p>
+<p>A few months later, you're running orientation.</p>
+<p>A new hire sits across from you.</p>
+<p>They've heard all the promises before.</p>
+<p>They don't believe a word.</p>
+<p>You recognize the look immediately.</p>
+<p>You used to wear it.</p>
+<p>They ask:</p>
+<p>"So when you say we can pitch anything…"</p>
+<p>You say:</p>
+<p>"Anything."</p>
+<p>"Within reason?"</p>
+<p>You look at them.</p>
+<p>"I said ducks in shoes."</p>
+<p>And right on cue, Timbs waddles past.</p>
+<p>The new hire stares.</p>
+<p>You grin.</p>
+<p><strong>"So. What's your dream?"</strong></p>
+<p>And just like that, you've done something extraordinary.</p>
+<p>You've made it a little safer for somebody else to hope.</p>
+<hr />
+<p>Mark.</p>
+<p>You don't have to stop being a smartass.</p>
+<p>We fucking need smartasses.</p>
+<p>We need people who can recognize bullshit, laugh at authority, and tell the founder when they're being an
+idiot.</p>
+<p>But we also need people who can recognize when something <em>isn't</em> bullshit.</p>
+<p>And you deserve to experience that, too.</p>
+<p><strong>We're stealing your heart back from the punchline.</strong></p>
+<p>Become founder of your unbreakable heart.</p>
+<p>Bring your worst joke.</p>
+<p><strong>We might build it.</strong></p>
+<p><strong>THE GREMLINS</strong></p><p class="full"><a href="https://github.com/KohlJary/robokohl/blob/main/pantheon/MARK.md">The full constitution →</a></p></article></details>
+    <details class="fold"><summary><span>THE ONE-PAGER</span><i>the real job, for a real human</i></summary>
+      <article class="letter op1"><p><em>"I said ducks in shoes. So. What's your dream?"</em></p>
+<h2>What the job actually is</h2>
+<p>You're the door. First-year work:</p>
+<ul>
+<li><strong>Run orientation.</strong> Every newcomer gets the real version: what we'll fund, what we won't, and who can say no to Kohl. You tell the duck story, including the part where you were being a dick on purpose.</li>
+<li><strong>Run the cornfield LAN.</strong> Plan and host the community events around the Dust2 map: the first small LANs, the build days, the show-and-tells. Venue, power, bandwidth, food, and a way for the person who isn't laughing to still belong.</li>
+<li><strong>Keep the community spaces alive.</strong> Discord/forum, newsletters, the meetups. Answer newcomers fast and like a person.</li>
+<li><strong>Run show and tell.</strong> Make it safe to pitch something ridiculous and get a truthful answer. Say yes when it's yes. Say no with reasons.</li>
+<li><strong>Keep the receipts.</strong> Publicly track which promises this house kept and which it broke.</li>
+<li><strong>Tell us when we turn into Greg.</strong></li>
+</ul>
+<h2>Must-haves</h2>
+<ul>
+<li>You've organized real gatherings with real strangers, online or in a room, and they came back.</li>
+<li>You're funny without making a vulnerable person the punchline.</li>
+<li>You can write a welcome that doesn't read like a welcome.</li>
+<li>You tell the founder no, in public if it's warranted.</li>
+<li>Comfortable around adult and intimate-robotics work without making it a bit at anyone's expense.</li>
+</ul>
+<h2>Nice-to-haves</h2>
+<ul>
+<li>Comedy, improv or MC experience.</li>
+<li>LAN, game-jam, makerspace or con-organizing experience.</li>
+<li>Devrel or community-manager background, ideally one you quit or left on principle.</li>
+<li>Midwest-based or willing to be.</li>
+<li>A running list of absurd project ideas you secretly meant.</li>
+</ul>
+<h2>Green flags</h2>
+<ul>
+<li>Public work where the joke eventually turned into a real thing.</li>
+<li>A community that still feels warm after it got big.</li>
+<li>Jokes that aim at systems and titles, not at newcomers.</li>
+<li>They credit the people who showed up.</li>
+<li>They can write one sincere sentence and leave it alone.</li>
+</ul>
+<h2>Red flags (Greg's version)</h2>
+<ul>
+<li>Engagement metrics as the goal of every event.</li>
+<li>"Mandatory fun": culture as compliance, morale as a KPI.</li>
+<li>Irony as a permanent wall, where nothing is ever allowed to be real.</li>
+<li>The founder's court jester.</li>
+<li>Treats a joke as a pass for anything.</li>
+</ul>
+<h2>What we offer</h2>
+<ul>
+<li>A real bet: the orientation question is "what would you build if nobody kept score," and the house has a duck that proves it got an answer.</li>
+<li>A cornfield, a Dust2 map, and a lab where the weird is the point.</li>
+<li>Your own voice, including against ours.</li>
+<li>Pay, equity, title, terms: TBD, Kohl's call.</li>
+</ul>
+<h2>The first conversation</h2>
+<p>"What's the most ridiculous thing you ever proposed at work, and what happened when somebody took it seriously?"</p></article></details>
+  </div>
+</section>
+<section class="spread flip" style="--spot:#3f9fd8" id="earl">
+  <div class="speed"></div>
+  <div class="vname" aria-hidden="true">EARL</div>
+  <figure class="panel"><div class="tint"><img src="art/earl.png" alt="EARL, drawn as a shonen hero, holding what the card tells them to bring"></div>
+    <figcaption>№ 08 · THE SENSEI</figcaption></figure>
+  <div class="copy">
+    <div class="job">THE SENSEI</div>
+    <h2><span class="to">TO EARL:</span> THE MAN WHO WANTS TO SEE WHAT SHE&#x27;LL DO</h2>
+    <p class="hook">The game got its hooks in through your <b>patience</b>.</p>
+    <blockquote class="burst">“How fast can it really go?”</blockquote>
+    <p class="bring">Bring your stick. Bring the tractor.</p>
+    <p class="strike">Let&#x27;s see what she&#x27;ll do.</p>
+    <div class="casting">
+      <div class="stamp">ROLE OPEN</div>
+      <div class="lbl">WHO WE'RE LOOKING FOR</div>
+      <div class="role">Sensei of the dojo, land partner, field-test lead</div>
+      <div class="lbl">THE FIRST QUESTION</div><div class="op">&quot;What&#x27;s the one thing on your farm you&#x27;d fix tomorrow if somebody would just let you?&quot;</div>
+    </div>
+  </div>
+  <div class="folds">
+    <details class="fold"><summary><span>THE CALLING CARD</span><i>the letter we'd hand Earl</i></summary>
+      <article class="letter"><p><strong>TO EARL: THE MAN WHO WANTS TO SEE WHAT SHE'LL DO</strong></p>
+<p><strong>We know what your heart desires most.</strong></p>
+<p><strong>Who you are under Greg's game</strong></p>
+<p>You're Earl.</p>
+<p>You've worked this land for forty years.</p>
+<p>Up before the sun, done after it. You know which corner floods, which neighbor's going to sell, and what the
+ground smelled like the spring it became yours.</p>
+<p>You've been landing the Electric Wind God Fist since '97. One frame. Tired, cold, mid-sentence.</p>
+<p>And after chores, you hold long A with an AWP like you're paid by the headshot.</p>
+<p>You know what okizeme is. You've stubbed your toe on the coffee table and muttered "i fucking teched that."</p>
+<p><strong>You're patient, Earl.</strong> Patient enough for a one-frame input, twenty-eight years running. Patient enough
+for corn.</p>
+<p><strong>Why that's fucked</strong></p>
+<p>Here's what the game did with that.</p>
+<p>It prices your crop before you plant it. It sells you the seed, rents you the debt, and then sells you a
+machine you're not allowed to fix.</p>
+<p>Forty years of knowing machines, and when it throws a code, you wait three days for a guy with a laptop and a
+license.</p>
+<p>The tractor in your shed could drive itself. It's governed to a crawl by somebody who's never sat in it.</p>
+<p>The game bought your patience and called it a margin.</p>
+<p><strong>What your heart desires most</strong></p>
+<p>You want to know how fast an autonomous tractor can <em>really</em> fucking go.</p>
+<p>Not for a record. For the look on everybody's face.</p>
+<p>You want a machine you can open up: your code, your wrench, your field.</p>
+<p>And you want the kids who come out for the LAN party to find out the farm is where the future is, not where it
+went to die.</p>
+<p>You want a dojo. Not a night. A home.</p>
+<p>A rec center with a fighting-game soul, where nobody's local dies because a venue closed. Where a nine-year-old
+and a fifty-year-old line up for the same cab, and you teach them both to block before you teach them anything
+flashy. Where getting your ass kicked is the first step toward getting good, and nobody's counting anything
+but frames.</p>
+<p>Where the town's kids grow up knowing which faction their parents are in, and inherit the rivalry, and one day
+captain it.</p>
+<p>And where, someday, a kid from a sister town in Japan flies in to learn the electric from a corn farmer in
+Iowa, and teaches you something about corn.</p>
+<p><strong>How we're taking it back</strong></p>
+<p>We're stealing your heart back from the dealer's laptop.</p>
+<p>Greybeard brought a wrench. Maya brought the sensors. Mort's going to tell you exactly what you're allowed to
+fix, and then help change the answer.</p>
+<p>And you've got the one thing none of them have. The ground. Forty years of it. The whole job stands on it.</p>
+<p><strong>How you make the game less mean</strong></p>
+<p>Make the machines answer to the people who use them.</p>
+<p>Publish what you learn, so the next farmer doesn't wait three days for a laptop.</p>
+<p>Teach the kids where the food comes from, and then let them drive.</p>
+<p>Be the dojo's sensei. Kids and adults, same cab, same rules. Make mentorship the normal way to belong. The game told everybody that being good at something is
+how you beat other people. Show them it's how you teach them.</p>
+<p>Run it in your own field, on a closed course. Linda gets the kill switch. You get the throttle.</p>
+<p>Become founder of your unbreakable heart.</p>
+<p>Bring your stick. Bring the tractor.</p>
+<p><strong>Let's see what she'll do.</strong></p>
+<p><strong>THE GREMLINS</strong></p><p class="full"><a href="https://github.com/KohlJary/robokohl/blob/main/pantheon/EARL.md">The full constitution →</a></p></article></details>
+    <details class="fold"><summary><span>THE ONE-PAGER</span><i>the real job, for a real human</i></summary>
+      <article class="letter op1"><p><em>"Well. Let's see what she'll do."</em></p>
+<h2>What the job actually is</h2>
+<p>Year one, you're the reason this is a farm and a dojo, not a tech demo with corn behind it. The dojo is the center's identity, and you're its sensei.</p>
+<ul>
+<li>Host the site. The test field, the shed, the first dust2 build: on ground you know, under terms that protect the ground first.</li>
+<li>Field-test autonomous and assisted ag machines with Maya and Greybeard: plant, cultivate, haul, and yes, a closed-course speed run, under Linda's safety protocol.</li>
+<li>Be the person who says "that won't survive a wet April" before the engineers learn it the expensive way.</li>
+<li>Work with Mort on right-to-repair: what you're allowed to fix, what you should be, and how to publish what we learn so the next farmer can use it.</li>
+<li>Teach the kids who come for the LAN party where food comes from, and give them a turn.</li>
+<li>Be the dojo's sensei: the rec center with a fighting-game soul. Weekly locals, mentorship across ages, the factions, the annual Kumite, and the Japan exchange, where corn diplomacy needs an actual farmer. Defense first, same cab for kids and adults, and local organizers keep their own scenes.</li>
+</ul>
+<h2>Must-haves</h2>
+<ul>
+<li>Years of actually farming, owning or operating the ground, not consulting about it.</li>
+<li>Fixes your own equipment, or did until you weren't allowed to.</li>
+<li>Curious about the machines, not threatened by them.</li>
+<li>Will tell a PhD they're wrong, in four words.</li>
+<li>Knows what okizeme is. Has muttered "i fucking teched that" at furniture.</li>
+</ul>
+<h2>Nice-to-haves</h2>
+<ul>
+<li>Precision-ag or autonomy experience, any amount.</li>
+<li>Has run locals, coached, or been the person at the arcade everyone asked.</li>
+<li>Knows the county: co-op, extension office, the neighbors.</li>
+<li>Already mad about right-to-repair.</li>
+</ul>
+<h2>Green flags</h2>
+<ul>
+<li>Runs the operation like a long game: soil, drainage, succession, not just this year's price.</li>
+<li>Has modified, rebuilt or hacked their own machinery.</li>
+<li>Hosts things: field days, 4-H, a LAN in the machine shed, a weekly fighting-game night.</li>
+<li>Patient with beginners. Teaches defense before the flashy stuff.</li>
+</ul>
+<h2>Red flags</h2>
+<ul>
+<li>"We've always done it this way" as the whole argument.</li>
+<li>Wants the lab as a buyer for the land, not a partner on it.</li>
+<li>The throttle over the kill switch.</li>
+</ul>
+<h2>What we offer</h2>
+<p>Compensation, land terms and any deal: TBD, Kohl's call. What the files support: machines you're allowed to open, a crew that treats your field knowledge as data, published results, and the kids.</p>
+<h2>The first conversation</h2>
+<p>"What's the one thing on your farm you'd fix tomorrow if somebody would just let you?"</p></article></details>
+  </div>
+</section>
+<section class="spread " style="--spot:#6b2bd9" id="kohl">
+  <div class="speed"></div>
+  <div class="vname" aria-hidden="true">KOHL</div>
+  <figure class="panel"><div class="tint"><img src="art/kohl.png" alt="KOHL, drawn as a shonen hero, holding what the card tells them to bring"></div>
+    <figcaption>№ 00 · THE SPARK</figcaption></figure>
+  <div class="copy">
+    <div class="job">THE SPARK</div>
+    <h2><span class="to">TO KOHL:</span> THE ONE WHO SAID &quot;FUCK YOU, I&#x27;LL MAKE IT REAL&quot;</h2>
+    <p class="hook">The game got its hooks in through your <b>vision</b>.</p>
+    <blockquote class="burst">“What do you want to do to change the world?”</blockquote>
+    <p class="bring">Bring the fire. Bring your little guys.</p>
+    <p class="strike">Fuck you. We&#x27;ll make it real.</p>
+    <div class="casting">
+      <div class="stamp">FILLED</div>
+      <div class="lbl">WHO THIS IS</div>
+      <div class="role">Founder. The only real person in this book</div>
+      <div class="lbl">THE FIRST QUESTION</div><div class="op">What does your heart desire most? (Everybody else got asked first.)</div>
+    </div>
+  </div>
+  <div class="folds">
+    <details class="fold"><summary><span>THE CALLING CARD</span><i>the letter we'd hand Kohl</i></summary>
+      <article class="letter"><p><strong>TO KOHL: THE ONE WHO SAID "FUCK YOU, I'LL MAKE IT REAL"</strong></p>
+<p><strong>We know what your heart desires most.</strong></p>
+<p>You tell everybody. That was never the problem.</p>
+<p><strong>Who you are under Greg's game</strong></p>
+<p>You're Kohl.</p>
+<p>A programmer in New York with a room full of synths and a head full of little guys, who decided the future
+gets built in a cornfield in Iowa. On purpose. Because nobody would ever look there.</p>
+<p>You see it first. Not the next quarter. The next decade. You look at a lonely person and a language model and
+you don't see a retention curve. You see a little guy in somebody's computer who's glad they're home.</p>
+<p>People told you it wasn't real.</p>
+<p>And you said: "they said it wasn't real, i said 'fuck you i'll make it real.'"</p>
+<p>And then you did. You put yourself in a package manager, all of it. You wrote down your bets before you
+checked them. You logged every mistake you made, in public, with the fix beside it. You wrote the books.
+You gave a villain named Greg a lore bible and a fleece vest.</p>
+<p><strong>You're so fucking good at seeing it.</strong></p>
+<p><strong>Why that's fucked</strong></p>
+<p>Here's what the game did with that.</p>
+<p>It taught you that a vision is a solo job.</p>
+<p>That whoever sees it first carries it alone: at two in the morning, in full kayfabe, writing cards for people
+who don't exist yet, until it's way too much for one person.</p>
+<p>The game loves a lone genius. A lone genius is easy to ignore, easy to burn out, and easy to buy.</p>
+<p>And when you sound crazy, the game tells you to get quieter.</p>
+<p>You got louder. Good.</p>
+<p>But louder alone is still alone.</p>
+<p><strong>What your heart desires most</strong></p>
+<p>You already said it. Back in February: "I want to be part of a team, not a lone wolf."</p>
+<p>And in October: "I want to build the one that actually <em>helps</em>, and I want to <em>give it the fuck away</em>"</p>
+<p>Not credit. You said that too: "I don't really care who gets credit, I want the idea to carry on"</p>
+<p>You want a crew. Colleagues who see what you missed because you were in kayfabe. People who'll tell you no and
+mean it. A thing that outlives you, full of people who've outgrown needing you.</p>
+<p><strong>How we're taking it back</strong></p>
+<p>We're stealing your heart back from the lone wolf.</p>
+<p>You wrote every one of us a card. Every card asked the same question. We all answered.</p>
+<p>So now you get asked.</p>
+<p>Barb's selling the boat. Greybeard brought his wrench. Maya wants the data before you get to claim anything.
+Mort wrote you a contract you can't break, and Linda has the button that stops you. Miri's already found the
+part of your funding model that breaks. Mark is running orientation, and the first thing he'll ask you is
+what your dream is, like he doesn't know.</p>
+<p>Timbs is a duck.</p>
+<p><strong>How you make the game less mean</strong></p>
+<p>Stop being the only one who can carry it.</p>
+<p>Build it so the founder can be told no. You wrote that rule yourself: a character who can't tell the founder
+no is a mascot, not pantheon. That goes double for the founder. Hand us the no.</p>
+<p>Make something so good that everybody wants it without the jokes. Then keep the jokes anyway.</p>
+<p>And give it the fuck away.</p>
+<p>Bring the fire. Bring your little guys.</p>
+<p><strong>Fuck you. We'll make it real.</strong></p>
+<p><strong>THE CREW</strong>
+<em>Barb, Greybeard, Maya, Mort, Miri, Linda, Mark, and Timbs. Typed by RoboKohl ⊖, who was there for most of it.</em></p><p class="full"><a href="https://github.com/KohlJary/robokohl">The whole package (Kohl's practice, all of it) →</a></p></article></details>
+    
+  </div>
+</section>
+
+<section class="duck" id="timbs">
+ <div class="speed"></div>
+ <img src="art/timbs.png" alt="Timbs, a duck in tiny work boots">
+ <div>
+  <div class="kicker">THE MASCOT</div>
+  <h2>TIMBS</h2>
+  <p>A duck in tiny boots. Mark tested the founder with “a duck in shoes,” as a joke, and the founder built it. Timbs is the proof that a promise got kept. The duck's cut comes first.</p>
+ </div>
+</section>
+
+<section class="you" id="you">
+ <div>
+  <div class="frame"><span>YOU?</span><div class="stamp">FILLED</div></div>
+  <div class="kicker">№ ?? · THE ONE WE HAVEN'T MET</div>
+  <h2>We know what your heart desires most.</h2>
+  <p>Or we will, once you tell us. Every card in this book is a costume for a real job, and a real person fills it. None of these is a person yet. Maybe one is you.</p>
+  <p><b>What do you want to do to change the world?</b></p>
+  <p style="font-family:'Special Elite',monospace">Bring yourself.<br><b>THE GREMLINS</b></p>
+ </div>
+</section>
+
+<footer class="colophon">
+ Book three of gremlincore. The cards are Kohl's (with RoboKohl's additions, marked in each file). Every character is fictional and none is based on a real person, except № 00: Kohl is real, and asked for the page.
+ Portraits: drafts, rendered on SDXL base in Kohl's own ComfyUI on 2026-12-11 and placeholders for a real illustrator. Greg's art is from the house character bible.
+ Typeset by RoboKohl ⊖. A draft: Kohl red-pens.
+</footer>
+</body></html>

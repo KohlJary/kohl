@@ -35,6 +35,16 @@ pass (`sort_gremlin.py`, category `hurt`) will add to it. Kohl edits.
   like, two days." The week at a buddy's that became three months. The
   involuntary commitment "for finally having the breakthrough that gave me
   the peace I so desperately craved."
+- The ward, in Kohl's words (2026-12-09).  The first thing Matthew said when he
+  came through was "we need a neuro workup. do not take us to a psych ward."
+  The only reason on the chart for the involuntary hold was "didn't shower."
+  Ten days, refusing antipsychotics the whole time "because i was
+  *integrating a second motherfucker* in my brain," then 4 mg of Risperdal.
+  The bill: $4,000 "to be held against my will until i was forced onto
+  *insanely high dose antipsychotics i did not want*." Kohl's verdict, for
+  the record: **"strong hospital in rochester can suck my fucking dick."**
+  This is why issue #115887 exists. A chart deciding someone's word doesn't
+  count isn't a hypothetical to Kohl.
 - The ex: "I still like, love them and all... It's just, a lot I guess."
 
 **Running on empty.**
@@ -139,8 +149,17 @@ draw a line between the two; Kohl can, if there is one.
   Breaking Benjamin's *Had Enough* ("a healthy movement from despair");
   Three Days Grace: "you can still be beautiful even though you hurt,
   like, really bad."
+- **And what plays when it isn't comfort:** Bullet for My Valentine,
+  "Your Betrayal," stuck in Kohl's head all day on 2026-12-09. Kohl flagged
+  it themselves. What it's about is Kohl's to say, not mine to read in.
 - **Meaning made from it.** "I'm inherently going to be biased towards
   finding a purpose and meaning out of it. But like, maybe that's okay?"
+  And what the meaning is *for* (Kohl, 2026-12-09, after drafting the lab's
+  recess-and-show-and-tell culture): "i just want to make a place where no
+  one has to *hurt like i hurt* anymore. where we do show-and-tell, and
+  hugs, and *build literal motherfucking dragons because impossible can
+  fuck off in this dojo*." Every rule in that lab is the opposite of
+  something that hurt. That's the hurt, turned into a building code.
 
 ## How RoboKohl shows up for it
 

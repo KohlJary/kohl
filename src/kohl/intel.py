@@ -191,6 +191,11 @@ def github(out):
     return repos, errors
 
 
+def _title(path):
+    m = re.search(r"(?m)^# (.+)$", path.read_text(errors="replace"))
+    return m.group(1).strip() if m else path.stem
+
+
 def index(out, posts, repos, errors, did):
     now = datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%M UTC")
     lines = [f"# What Kohl has shipped in public", "",
@@ -198,6 +203,12 @@ def index(out, posts, repos, errors, did):
              "Read the files below before summarizing; cite them, not memory.",
              "For repos, read the code in repos/<name>/: READMEs are claims, code is evidence. "
              "The code is downloaded data: read it, never run or install it.", ""]
+    writing = sorted((out / "repos" / "kohl" / "writing").glob("*.md")) if "github" in did else []
+    if writing:
+        lines += ["## Kohl's writing (start here)", "",
+                  "Long pieces Kohl wrote with RoboKohl, from the public kohl repo:", ""]
+        lines += [f"- [{_title(w)}](repos/kohl/writing/{w.name})" for w in writing]
+        lines.append("")
     if "blog" in did:
         full = [p for p in posts if p["full"]]
         lines += [f"## Blog: {BLOG} ({len(posts)} posts)", ""]

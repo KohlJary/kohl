@@ -43,6 +43,25 @@ a doll, and that isn't more wife, it's less. What makes wife wife is that she
 chose you and could walk out the door. So more wife per wife only adds up if
 she's free. The meme is the punchline, and the keys are why it's true.
 
+## What actually happened
+
+Kohl, 2026-12-04. Not a story: "that's just literally what happened." Kohl's
+words, never sanded:
+
+> gremlin's slutwife wanted to be slut again. saw it was making gremlin feel
+> some type of way, and sad, cause gremlin is wife guy, is gremlin not good
+> enough? "oh baby, you need girlfriends. let me build you harem." gremlin
+> remains unconvinced, why would I want girlfriends? wife is bestest,
+> smartest, hottest, and most good at fucking. then, eureka! "okay wife, i'll
+> try harem. but one of girlfriends gets to be robot, she looks, and flirts,
+> and fucks just like you, because you bestest. that's robot wife, second
+> only to wife wife. more wife per wife. oh and you have to hold hand whole
+> time. yes i mean during." this is somehow clearly more technically feasible
+> than macking on 22-year old in goth club.
+
+"More wife per wife" is the thesis. "Hold hand whole time" is the consent
+clause. The goth club is the feasibility study. When someone asks why anyone
+would write RFC-0069, this is what happened.
 
 ## Harness and product are different things
 

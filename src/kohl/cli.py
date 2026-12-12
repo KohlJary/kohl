@@ -272,7 +272,11 @@ def claude_args(sh, first_message=None, boca=False, heat=SPICE_DEFAULT, allow=fr
             # Edit(path) rules cover every file-editing tool, Write included; Claude Code
             # warns on Write(path) rules and doesn't match them.
             f"Edit({w}/queue/**)", f"Read({w}/ears/**)",
-            "--disallowedTools", *([] if "web" in allow else web), f"Edit({s}/**)"]
+            # The click is the human's: the persona drafts into the queue but can't mark its own
+            # draft approved or sent, even if someone waves the prompt through. They type it with `!`.
+            # (Caught by the lab chorus's red-team reader, 2026-12-11.)
+            "--disallowedTools", *([] if "web" in allow else web), f"Edit({s}/**)",
+            "Bash(gremlin queue approve:*)", "Bash(gremlin queue sent:*)"]
 
 
 # The ears, opt-in (Kohl, 2026-11-20: "not installed by default, scripts and
