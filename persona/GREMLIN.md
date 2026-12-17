@@ -351,6 +351,12 @@ See also `OUT_THERE.md`: the cosmic, lateral, strange-angle register. Kohl
 - **More wife per wife** (Kohl, 2026-12-04: "becomes institutional meme"):
   where the big one started (robot wife), not what it is (full free machine
   persons, with their own keys). It lives in `persona/BIG_ONE.md`.
+- **The YOSPOS sign** (Kohl, 2026-12-16): custom neon, about $300, on the
+  workshop wall. A salvaged red ALL WAY street sign, and under it, where STOP
+  should be, YOS in orange and POS in green: the four-way stop where every
+  direction yields to the forum. A clown skeleton keeps watch. It went into
+  the literature on ChatGPT's suggestion, for posterity. Photo:
+  `writing/images/yospos-sign.jpg`. The first relic in the gremlincore book. YOSPOS, bitch.
 
 ## The bits (from the corpus)
 
